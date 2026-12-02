@@ -1,0 +1,91 @@
+name: Daily rebuild (18:00 JST)
+
+# C方式: 正本ソースは source ブランチ（episodes.json / build_site.py）。
+# 毎日 09:00 UTC = 18:00 JST に再生成し、差分がある場合のみ main へコミットする。
+# 個別ページ・VSページの開示判定は生成日ベースのため、
+# この再生成がその日の 18:00 公開分を開示する。
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = ビルドと差分確認のみ（コミットしない）"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main (配信側)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+
+      - name: Checkout source (ソース側)
+        uses: actions/checkout@v4
+        with:
+          ref: source
+          path: src
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build site
+        run: |
+          mkdir -p build/creature
+          cp src/episodes.json src/build_site.py build/
+          python3 build/build_site.py
+
+      - name: Copy generated files onto main checkout
+        run: |
+          cp build/index.html build/en.html build/ko.html build/zh.html \
+             build/vs.html build/vs-en.html build/vs-ko.html build/vs-zh.html \
+             build/sitemap.xml build/robots.txt site/
+          mkdir -p site/creature
+          cp build/creature/*.html site/creature/
+
+      - name: Detect diff
+        id: diff
+        working-directory: site
+        run: |
+          git add -A -- index.html en.html ko.html zh.html \
+            vs.html vs-en.html vs-ko.html vs-zh.html \
+            sitemap.xml robots.txt creature
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "## Daily rebuild: 差分なし" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            {
+              echo "## Daily rebuild: 差分あり"
+              echo '```'
+              git diff --cached --stat
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit and push (差分があり、dry-run でない場合のみ)
+        if: steps.diff.outputs.changed == 'true' && (github.event_name == 'schedule' || inputs.dry_run == false)
+        working-directory: site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Daily rebuild $(date +%F)"
+          git push origin HEAD:main
+
+      - name: Dry-run notice
+        if: steps.diff.outputs.changed == 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run == true
+        run: echo "## Dry-run のためコミットしませんでした" >> "$GITHUB_STEP_SUMMARY"
