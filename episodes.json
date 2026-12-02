@@ -1745,16 +1745,24 @@
     "name_ko": "오고포고",
     "name_zh": "奥古布古",
     "category": "UMA",
-    "hook": "",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "hook": "1926年、約30台の車が同時に見た。ネッシーより7年早かった湖の怪物",
+    "hook_en": "In 1926, some 30 cars saw it at once — the lake monster that came seven years before Nessie",
+    "hook_ko": "1926년, 자동차 약 30대가 동시에 목격했다. 네시보다 7년 빨랐던 호수의 괴물",
+    "hook_zh": "1926年，约30辆车同时目击——比尼斯湖水怪成名早了7年的湖怪",
+    "status": "scheduled",
+    "date": "2027-01-10",
+    "youtube_url": "https://youtu.be/CB6NRYx40EY",
     "region_ja": "カナダ・オカナガン湖",
     "region_en": "Okanagan Lake, Canada",
     "region_ko": "캐나다 오카나간호",
     "region_zh": "加拿大奥卡纳根湖",
     "lat": 49.9,
-    "lng": -119.5
+    "lng": -119.5,
+    "stats": {
+      "length_m": 15,
+      "danger": 10,
+      "status": "unconfirmed"
+    }
   },
   {
     "no": 67,
