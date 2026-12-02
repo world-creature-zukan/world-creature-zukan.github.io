@@ -1797,16 +1797,24 @@
     "name_ko": "도버 데몬",
     "name_zh": "多佛恶魔",
     "category": "UMA",
-    "hook": "",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "hook": "目撃は25時間だけ。半世紀、2度目は現れていない",
+    "hook_en": "Sightings lasted just 25 hours — and in half a century, it has never shown itself again",
+    "hook_ko": "목격은 단 25시간뿐. 반세기가 지나도 두 번째 등장은 없었다",
+    "hook_zh": "目击仅持续了25小时——半个世纪过去，它再也没有出现过",
+    "status": "scheduled",
+    "date": "2027-01-12",
+    "youtube_url": "https://youtu.be/JqaurwRb8k0",
     "region_ja": "米・マサチューセッツ州ドーバー",
     "region_en": "Dover, Massachusetts, USA",
     "region_ko": "미국 매사추세츠 도버",
     "region_zh": "美国马萨诸塞州多佛",
     "lat": 42.25,
-    "lng": -71.28
+    "lng": -71.28,
+    "stats": {
+      "length_m": 1.07,
+      "danger": 5,
+      "status": "unconfirmed"
+    }
   },
   {
     "no": 69,
