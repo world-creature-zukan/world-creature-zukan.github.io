@@ -82,6 +82,33 @@ GA_SNIPPET = """<!-- Google tag (gtag.js) -->
   gtag('js', new Date());
   gtag('config', '__GA_ID__');
 </script>""".replace("__GA_ID__", GA_MEASUREMENT_ID)
+TO_TOP_HTML = """<style>
+#toTop{position:fixed;right:16px;bottom:16px;z-index:1200;width:54px;height:54px;border-radius:50%;
+ background:#101736;color:#ffd23f;border:3px solid #ffd23f;box-shadow:0 4px 0 #000,0 8px 18px rgba(0,0,0,.5);
+ font-family:inherit;font-weight:900;font-size:11px;line-height:1.05;cursor:pointer;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+ opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s;}
+#toTop .arr{font-size:15px;line-height:1;}
+#toTop.show{opacity:1;pointer-events:auto;transform:none;}
+#toTop:active{transform:translateY(3px);box-shadow:0 1px 0 #000,0 4px 10px rgba(0,0,0,.5);}
+</style>
+<button id="toTop" type="button" aria-label="Back to top"><span class="arr">▲</span><span>TOP</span></button>
+<script>
+(function(){
+  var btn = document.getElementById("toTop");
+  if (!btn) return;
+  function onScroll(){
+    var mw = document.getElementById("mapwrap");
+    var mapOn = mw && !mw.hidden;
+    btn.classList.toggle("show", !mapOn && window.scrollY > 500);
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  window.addEventListener("resize", onScroll);
+  btn.addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+  onScroll();
+})();
+</script>
+"""
 ADSENSE_SNIPPET = """<meta name="google-adsense-account" content="ca-pub-1253993109486246">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1253993109486246"
      crossorigin="anonymous"></script>"""
@@ -865,7 +892,7 @@ function setMode(m){
 document.getElementById("modeZukan").addEventListener("click", () => setMode("zukan"));
 document.getElementById("modeMap").addEventListener("click", () => setMode("map"));
 </script>
-</body>
+%%TOTOP%%</body>
 </html>
 """
 
@@ -1043,6 +1070,7 @@ def build_page(episodes, lang, today):
     html = TEMPLATE
     repl = {
         "%%GA_TAG%%": GA_SNIPPET + "\n" + ADSENSE_SNIPPET,
+        "%%TOTOP%%": TO_TOP_HTML,
         "%%FAVICON%%": favicon_links(""),
         "%%HTML_LANG%%": lang,
         "%%TITLE%%": L["title"],
@@ -1267,7 +1295,7 @@ DETAIL_TEMPLATE = r"""<!DOCTYPE html>
   </div>
   <div>© %%SITE_NAME%%</div>
 </footer>
-</body>
+%%TOTOP%%</body>
 </html>
 """
 
@@ -1457,6 +1485,7 @@ def build_detail_page(e, lang, today, prev_e, next_e):
     html = DETAIL_TEMPLATE
     repl = {
         "%%GA_TAG%%": GA_SNIPPET + "\n" + ADSENSE_SNIPPET,
+        "%%TOTOP%%": TO_TOP_HTML,
         "%%FAVICON%%": favicon_links("../"),
         "%%HTML_LANG%%": lang,
         "%%TITLE%%": esc(title),
@@ -1779,7 +1808,7 @@ if (VS_DATA.length >= 2){
 }
 renderVs();
 </script>
-</body>
+%%TOTOP%%</body>
 </html>
 """
 
@@ -1824,6 +1853,7 @@ def build_vs_page(episodes, lang, today):
     html = VS_TEMPLATE
     repl = {
         "%%GA_TAG%%": GA_SNIPPET + "\n" + ADSENSE_SNIPPET,
+        "%%TOTOP%%": TO_TOP_HTML,
         "%%FAVICON%%": favicon_links(""),
         "%%HTML_LANG%%": lang,
         "%%TITLE%%": esc(f"{V['title']} | {L['site_name']}"),
