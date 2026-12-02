@@ -1823,16 +1823,25 @@
     "name_ko": "가로와니",
     "name_zh": "Garowani",
     "category": "オリジナル",
-    "hook": "",
-    "status": "planned",
-    "date": null,
+    "hook": "ワニは陸では鈍い、は嘘だった。4本の脚を浮かせて跳ぶ、陸のワニ",
+    "hook_en": "'Crocodiles are slow on land' was a lie — a land crocodile that leaps with all four legs off the ground",
+    "hook_ko": "'악어는 육지에서 둔하다'는 거짓말이었다. 네 다리를 모두 띄우고 뛰는 육지의 악어",
+    "hook_zh": "“鳄鱼在陆地上迟钝”是谎言——四脚腾空跳跃的陆地鳄鱼",
+    "status": "scheduled",
+    "date": "2027-01-13",
     "youtube_url": null,
     "region_ja": "ボルネオ島の熱帯雨林",
     "region_en": "Borneo Rainforest",
     "region_ko": "보르네오 열대우림",
     "region_zh": "婆罗洲热带雨林",
     "lat": 0.9,
-    "lng": 113.9
+    "lng": 113.9,
+    "stats": {
+      "length_m": 4.0,
+      "weight_kg": 250,
+      "danger": 60,
+      "status": "original"
+    }
   },
   {
     "no": 70,
