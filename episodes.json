@@ -1771,16 +1771,24 @@
     "name_ko": "하브",
     "name_zh": "冲绳烙铁头",
     "category": "身近な危険",
-    "hook": "",
-    "status": "planned",
-    "date": null,
+    "hook": "ハブ退治の救世主マングース。でも384頭の胃に、ハブはたった1例だった",
+    "hook_en": "The mongoose was hailed as the savior that would wipe out the habu — but in 384 mongoose stomachs, researchers found just one habu",
+    "hook_ko": "하브 퇴치의 구세주 몽구스. 하지만 384마리의 위에서 발견된 하브는 단 한 건뿐이었다",
+    "hook_zh": "被当作消灭烙铁头救星的猫鼬——但在384只猫鼬的胃里，烙铁头只出现过1例",
+    "status": "scheduled",
+    "date": "2027-01-11",
     "youtube_url": null,
     "region_ja": "沖縄県",
     "region_en": "Okinawa, Japan",
     "region_ko": "오키나와현",
     "region_zh": "冲绳县",
     "lat": 26.3,
-    "lng": 127.8
+    "lng": 127.8,
+    "stats": {
+      "length_m": 2.4,
+      "danger": 85,
+      "status": "extant"
+    }
   },
   {
     "no": 68,
