@@ -1333,8 +1333,9 @@ def build_spec_html(e, lang):
 
     rows = row(D["spec_length"], "len", bar_pct(st["length_m"], 30, 1000),
                fmt_length(st["length_m"]))
-    rows += row(D["spec_weight"], "wgt", bar_pct(st["weight_kg"], 100000, 1e6),
-                fmt_weight(st["weight_kg"]))
+    if st.get("weight_kg") is not None:
+        rows += row(D["spec_weight"], "wgt", bar_pct(st["weight_kg"], 100000, 1e6),
+                    fmt_weight(st["weight_kg"]))
     rows += row(D["spec_danger"], "dgr", max(3, min(100, st["danger"])),
                 f'{st["danger"]} / 100')
     status_lbl = STAT_STATUS.get(st["status"], {}).get(lang, st["status"])
@@ -1753,7 +1754,7 @@ function renderVs(){
   let h = '<div class="fighters">' + fighterHtml(a) + fighterHtml(b) + '</div>';
   h += '<div class="cmp">';
   h += cmpRow(V.length, a.length_m, b.length_m, fmtLength, 1000);
-  h += cmpRow(V.weight, a.weight_kg, b.weight_kg, fmtWeight, 1e6);
+  if (a.weight_kg != null && b.weight_kg != null) h += cmpRow(V.weight, a.weight_kg, b.weight_kg, fmtWeight, 1e6);
   h += cmpRow(V.danger, a.danger, b.danger, v => v + " / 100", 0);
   h += '</div>';
   box.innerHTML = h;
@@ -1795,7 +1796,7 @@ def vs_data(episodes, lang, today):
             "region": region_of(e, lang),
             "youtube_url": e.get("youtube_url"),
             "length_m": st["length_m"],
-            "weight_kg": st["weight_kg"],
+            "weight_kg": st.get("weight_kg"),
             "danger": st["danger"],
         })
     return out
