@@ -1557,16 +1557,25 @@
   "name_ko": "오리너구리",
   "name_zh": "鸭嘴兽",
   "category": "実在",
-  "hook": "",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "hook": "1799年、『作り物』と疑われた哺乳類。くちばしの電気センサーは約4万個",
+  "hook_en": "Suspected of being a hoax in 1799 — the mammal whose bill packs some 40,000 electric sensors",
+  "hook_ko": "1799년 '조작' 의심을 받은 포유류. 부리의 전기 센서는 약 4만 개",
+  "hook_zh": "1799年被怀疑是「拼凑造假」的哺乳动物，喙部约有4万个电感受器",
+  "status": "scheduled",
+  "date": "2027-01-03",
+  "youtube_url": "https://youtu.be/_djPNd_yKbM",
   "region_ja": "タスマニア島",
   "region_en": "Tasmania, Australia",
   "region_ko": "태즈메이니아",
   "region_zh": "塔斯马尼亚",
   "lat": -41.0,
-  "lng": 145.5
+  "lng": 145.5,
+  "stats": {
+   "length_m": 0.5,
+   "weight_kg": 2.4,
+   "danger": 15,
+   "status": "endangered"
+  }
  },
  {
   "no": 60,
@@ -1575,16 +1584,25 @@
   "name_ko": "뱀파이어",
   "name_zh": "吸血鬼",
   "category": "伝説",
-  "hook": "",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "hook": "作り話のはずが、1732年に帝国が公式調査。軍医の報告書は実在する",
+  "hook_en": "Supposed to be fiction — yet in 1732 the Empire officially investigated, and the surgeons' report is real",
+  "hook_ko": "지어낸 이야기인 줄 알았는데, 1732년 제국이 공식 조사했다. 군의관의 보고서는 실재한다",
+  "hook_zh": "本应是虚构之物——1732年帝国却正式调查，军医的报告书真实存在",
+  "status": "scheduled",
+  "date": "2027-01-04",
+  "youtube_url": "https://youtu.be/6AC9kGOKaNg",
   "region_ja": "ルーマニア・トランシルヴァニア",
   "region_en": "Transylvania, Romania",
   "region_ko": "루마니아 트란실바니아",
   "region_zh": "罗马尼亚特兰西瓦尼亚",
   "lat": 46.0,
-  "lng": 25.0
+  "lng": 25.0,
+  "stats": {
+   "length_m": 1.7,
+   "weight_kg": 60,
+   "danger": 80,
+   "status": "legend"
+  }
  },
  {
   "no": 61,
