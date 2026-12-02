@@ -1692,16 +1692,25 @@
   "name_ko": "고블린상어",
   "name_zh": "欧氏尖吻鲛",
   "category": "深海・実在",
-  "hook": "",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "hook": "有名な『飛び出し顔』は標本の姿。本当の顎は秒速3.14メートルで射出される",
+  "hook_en": "The famous 'shooting jaw' face belongs to dead specimens — the real jaw fires at 3.14 m/s",
+  "hook_ko": "유명한 '튀어나온 턱' 얼굴은 표본의 모습. 진짜 턱은 초속 3.14미터로 발사된다",
+  "hook_zh": "著名的“飞出下巴”是标本的模样——真正的下巴以每秒3.14米射出",
+  "status": "scheduled",
+  "date": "2027-01-08",
+  "youtube_url": "https://youtu.be/jw1F1eEbvM8",
   "region_ja": "相模湾",
   "region_en": "Sagami Bay, Japan",
   "region_ko": "사가미만",
   "region_zh": "相模湾",
   "lat": 34.6,
-  "lng": 139.6
+  "lng": 139.6,
+  "stats": {
+   "length_m": 4,
+   "weight_kg": 800,
+   "danger": 10,
+   "status": "extant"
+  }
  },
  {
   "no": 65,
