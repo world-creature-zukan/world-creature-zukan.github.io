@@ -1362,8 +1362,10 @@ def build_spec_html(e, lang):
                 f'<div class="spec-bar"><div class="spec-fill {cls}" style="width:{pct}%"></div></div>'
                 f'<span class="spec-val">{esc(val)}</span></div>')
 
-    rows = row(D["spec_length"], "len", bar_pct(st["length_m"], 30, 1000),
-               fmt_length(st["length_m"]))
+    rows = ""
+    if st.get("length_m") is not None:
+        rows += row(D["spec_length"], "len", bar_pct(st["length_m"], 30, 1000),
+                    fmt_length(st["length_m"]))
     if st.get("weight_kg") is not None:
         rows += row(D["spec_weight"], "wgt", bar_pct(st["weight_kg"], 100000, 1e6),
                     fmt_weight(st["weight_kg"]))
@@ -1785,7 +1787,7 @@ function renderVs(){
   if (!a || !b){ box.innerHTML = ""; return; }
   let h = '<div class="fighters">' + fighterHtml(a) + fighterHtml(b) + '</div>';
   h += '<div class="cmp">';
-  h += cmpRow(V.length, a.length_m, b.length_m, fmtLength, 1000);
+  if (a.length_m != null && b.length_m != null) h += cmpRow(V.length, a.length_m, b.length_m, fmtLength, 1000);
   if (a.weight_kg != null && b.weight_kg != null) h += cmpRow(V.weight, a.weight_kg, b.weight_kg, fmtWeight, 1e6);
   h += cmpRow(V.danger, a.danger, b.danger, v => v + " / 100", 0);
   h += '</div>';
@@ -1827,7 +1829,7 @@ def vs_data(episodes, lang, today):
             "category": translate_category(e["category"], lang),
             "region": region_of(e, lang),
             "youtube_url": e.get("youtube_url"),
-            "length_m": st["length_m"],
+            "length_m": st.get("length_m"),
             "weight_kg": st.get("weight_kg"),
             "danger": st["danger"],
         })

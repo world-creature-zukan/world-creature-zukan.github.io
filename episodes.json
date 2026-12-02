@@ -1850,16 +1850,23 @@
     "name_ko": "야마타노오로치",
     "name_zh": "八岐大蛇",
     "category": "伝説",
-    "hook": "",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "hook": "八つの頭の大蛇。その有力な正体は、ヘビではなく川だった",
+    "hook_en": "An eight-headed giant serpent — yet its most likely identity was not a snake at all, but a river",
+    "hook_ko": "여덟 개의 머리를 가진 거대한 뱀. 그 유력한 정체는 뱀이 아니라 강이었다",
+    "hook_zh": "八个头的巨蛇——它最有力的真身不是蛇，而是一条河",
+    "status": "scheduled",
+    "date": "2027-01-14",
+    "youtube_url": "https://youtu.be/_KLWRUkJVBY",
     "region_ja": "島根県・出雲",
     "region_en": "Izumo, Shimane, Japan",
     "region_ko": "시마네현 이즈모",
     "region_zh": "岛根县出云",
     "lat": 35.35,
-    "lng": 132.9
+    "lng": 132.9,
+    "stats": {
+      "danger": 70,
+      "status": "legend"
+    }
   },
   {
     "no": 71,
