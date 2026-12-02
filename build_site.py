@@ -82,6 +82,9 @@ GA_SNIPPET = """<!-- Google tag (gtag.js) -->
   gtag('js', new Date());
   gtag('config', '__GA_ID__');
 </script>""".replace("__GA_ID__", GA_MEASUREMENT_ID)
+ADSENSE_SNIPPET = """<meta name="google-adsense-account" content="ca-pub-1253993109486246">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1253993109486246"
+     crossorigin="anonymous"></script>"""
 
 LANG_ORDER = ["ja", "en", "ko", "zh"]
 LANG_FILE = {"ja": "index.html", "en": "en.html", "ko": "ko.html", "zh": "zh.html"}
@@ -1039,7 +1042,7 @@ def build_page(episodes, lang, today):
     strings["unit"] = L["unit"]
     html = TEMPLATE
     repl = {
-        "%%GA_TAG%%": GA_SNIPPET,
+        "%%GA_TAG%%": GA_SNIPPET + "\n" + ADSENSE_SNIPPET,
         "%%FAVICON%%": favicon_links(""),
         "%%HTML_LANG%%": lang,
         "%%TITLE%%": L["title"],
@@ -1453,7 +1456,7 @@ def build_detail_page(e, lang, today, prev_e, next_e):
 
     html = DETAIL_TEMPLATE
     repl = {
-        "%%GA_TAG%%": GA_SNIPPET,
+        "%%GA_TAG%%": GA_SNIPPET + "\n" + ADSENSE_SNIPPET,
         "%%FAVICON%%": favicon_links("../"),
         "%%HTML_LANG%%": lang,
         "%%TITLE%%": esc(title),
@@ -1820,7 +1823,7 @@ def build_vs_page(episodes, lang, today):
     }, ensure_ascii=False, indent=1)
     html = VS_TEMPLATE
     repl = {
-        "%%GA_TAG%%": GA_SNIPPET,
+        "%%GA_TAG%%": GA_SNIPPET + "\n" + ADSENSE_SNIPPET,
         "%%FAVICON%%": favicon_links(""),
         "%%HTML_LANG%%": lang,
         "%%TITLE%%": esc(f"{V['title']} | {L['site_name']}"),
