@@ -259,7 +259,7 @@ function renderVs(){
   if (!a || !b){ box.innerHTML = ""; return; }
   let h = '<div class="fighters">' + fighterHtml(a) + fighterHtml(b) + '</div>';
   h += '<div class="cmp">';
-  h += cmpRow(V.length, a.length_m, b.length_m, fmtLength, 1000);
+  if (a.length_m != null && b.length_m != null) h += cmpRow(V.length, a.length_m, b.length_m, fmtLength, 1000);
   if (a.weight_kg != null && b.weight_kg != null) h += cmpRow(V.weight, a.weight_kg, b.weight_kg, fmtWeight, 1e6);
   h += cmpRow(V.danger, a.danger, b.danger, v => v + " / 100", 0);
   h += '</div>';
@@ -281,6 +281,32 @@ if (VS_DATA.length >= 2){
   selB.value = VS_DATA[1].no;
 }
 renderVs();
+</script>
+<style>
+#toTop{position:fixed;right:16px;bottom:16px;z-index:1200;width:54px;height:54px;border-radius:50%;
+ background:#101736;color:#ffd23f;border:3px solid #ffd23f;box-shadow:0 4px 0 #000,0 8px 18px rgba(0,0,0,.5);
+ font-family:inherit;font-weight:900;font-size:11px;line-height:1.05;cursor:pointer;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+ opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s;}
+#toTop .arr{font-size:15px;line-height:1;}
+#toTop.show{opacity:1;pointer-events:auto;transform:none;}
+#toTop:active{transform:translateY(3px);box-shadow:0 1px 0 #000,0 4px 10px rgba(0,0,0,.5);}
+</style>
+<button id="toTop" type="button" aria-label="Back to top"><span class="arr">▲</span><span>TOP</span></button>
+<script>
+(function(){
+  var btn = document.getElementById("toTop");
+  if (!btn) return;
+  function onScroll(){
+    var mw = document.getElementById("mapwrap");
+    var mapOn = mw && !mw.hidden;
+    btn.classList.toggle("show", !mapOn && window.scrollY > 500);
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  window.addEventListener("resize", onScroll);
+  btn.addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+  onScroll();
+})();
 </script>
 </body>
 </html>
