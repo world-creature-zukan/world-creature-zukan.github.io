@@ -400,6 +400,12 @@ TEMPLATE = r"""<!DOCTYPE html>
       radial-gradient(ellipse at 88% 0%, rgba(255,65,54,.13), transparent 50%),
       linear-gradient(180deg,#0a1434 0%, #050914 88%);
     border-bottom:6px solid #000;}
+  .hero-video{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;}
+  header::before{content:""; position:absolute; inset:0; z-index:1;
+    background:linear-gradient(180deg, rgba(4,6,15,.52), rgba(4,6,15,.28) 42%, rgba(4,6,15,.84));}
+  header>*{position:relative; z-index:2;}
+  header::after{z-index:3;}
+  @media (prefers-reduced-motion: reduce){.hero-video{display:none;}}
   header::after{content:""; position:absolute; left:0; right:0; bottom:0; height:10px;
     background:repeating-linear-gradient(45deg,var(--yellow) 0 18px,#07070a 18px 36px);}
   .logo{display:inline-block; font-family:var(--pop); font-size:.85rem; font-weight:800;
@@ -632,6 +638,9 @@ TEMPLATE = r"""<!DOCTYPE html>
 </head>
 <body>
 <header>
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="hero_poster.jpg" aria-hidden="true">
+    <source src="hero_loop.mp4" type="video/mp4">
+  </video>
   <div class="top-controls">
     %%LANG_SWITCH%%
     <div class="mode-toggle" role="group" aria-label="View mode">
