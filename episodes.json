@@ -1875,16 +1875,25 @@
     "name_ko": "황소상어",
     "name_zh": "牛鲨",
     "category": "危険",
-    "hook": "",
-    "status": "planned",
-    "date": null,
+    "hook": "サメは海の生き物。その常識を裏切り、川を3,700km遡る",
+    "hook_en": "Sharks are creatures of the sea — this one defied that rule and swam 3,700 km up a river",
+    "hook_ko": "상어는 바다의 생물. 그 상식을 배신하고, 강을 3,700km 거슬러 올라간다",
+    "hook_zh": "鲨鱼是海洋的生物——它背叛了这个常识，沿河逆流而上3,700公里",
+    "status": "scheduled",
+    "date": "2027-01-15",
     "youtube_url": null,
     "region_ja": "ニカラグア湖",
     "region_en": "Lake Nicaragua",
     "region_ko": "니카라과호",
     "region_zh": "尼加拉瓜湖",
     "lat": 11.6,
-    "lng": -85.35
+    "lng": -85.35,
+    "stats": {
+      "length_m": 2.4,
+      "weight_kg": 130,
+      "danger": 85,
+      "status": "extant"
+    }
   },
   {
     "no": 72,
