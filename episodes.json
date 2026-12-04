@@ -2116,16 +2116,25 @@
   "name_ko": "페가수스",
   "name_zh": "飞马",
   "category": "伝説",
-  "hook": "接点：実在の飛翔生物（コウモリ・翼竜）と翼の面積を比べ「翼馬は飛べるか」を検証する",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "hook": "500kgの馬に必要な翼は23mだった",
+  "status": "scheduled",
+  "date": "2027-01-24",
+  "youtube_url": "https://youtu.be/2TDc4u-7QmI",
   "region_ja": "ギリシャ・ヘリコン山",
   "region_en": "Mt. Helicon, Greece",
   "region_ko": "그리스 헬리콘산",
   "region_zh": "希腊赫利孔山",
   "lat": 38.35,
-  "lng": 22.83
+  "lng": 22.83,
+  "hook_en": "A 500 kg horse would need 23 m wings",
+  "hook_ko": "500kg의 말이 날려면 23m의 날개가 필요했다",
+  "hook_zh": "500公斤的马需要23米的翅膀",
+  "stats": {
+   "length_m": 23,
+   "weight_kg": 500,
+   "danger": 10,
+   "status": "legend"
+  }
  },
  {
   "no": 81,
@@ -2134,16 +2143,25 @@
   "name_ko": "스피노사우루스",
   "name_zh": "棘龙",
   "category": "古代",
-  "hook": "最大の肉食恐竜は、実は川で泳ぐ半水棲ハンターだった",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "hook": "最大の肉食恐竜は、川で泳ぐ半水生ハンターだった",
+  "status": "scheduled",
+  "date": "2027-01-25",
+  "youtube_url": "https://youtu.be/Vk2Ui83UaXI",
   "region_ja": "モロッコ・ケムケム",
   "region_en": "Kem Kem, Morocco",
   "region_ko": "모로코 켐켐",
   "region_zh": "摩洛哥凯姆凯姆",
   "lat": 31.1,
-  "lng": -5.0
+  "lng": -5.0,
+  "hook_en": "The largest meat-eating dinosaur was a semi-aquatic river hunter",
+  "hook_ko": "최대 육식 공룡은 강에서 헤엄치는 반수생 사냥꾼이었다",
+  "hook_zh": "最大的肉食恐龙，是在河里游泳的半水生猎手",
+  "stats": {
+   "length_m": 14.5,
+   "weight_kg": 7400,
+   "danger": 90,
+   "status": "extinct"
+  }
  },
  {
   "no": 82,
