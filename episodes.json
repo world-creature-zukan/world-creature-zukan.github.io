@@ -2090,16 +2090,24 @@
   "name_ko": "유리개구리",
   "name_zh": "玻璃蛙",
   "category": "実在",
-  "hook": "",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "hook": "寝ると血の89%を隠して透明になるカエル。腹が透けて内臓が見え、葉の上ではオスが卵を見守る",
+  "status": "scheduled",
+  "date": "2027-01-23",
+  "youtube_url": "https://youtu.be/Lk92XmYqOUQ",
   "region_ja": "エクアドル・雲霧林",
   "region_en": "Ecuador Cloud Forest",
   "region_ko": "에콰도르 운무림",
   "region_zh": "厄瓜多尔云雾林",
   "lat": -0.7,
-  "lng": -77.8
+  "lng": -77.8,
+  "hook_en": "A frog that hides 89 percent of its blood to turn transparent as it sleeps — see-through belly, and a father guarding eggs on a leaf",
+  "hook_ko": "자면 피의 89%를 숨겨 투명해지는 개구리",
+  "hook_zh": "睡觉时藏起89%的血液变透明的青蛙",
+  "stats": {
+   "length_m": 0.032,
+   "danger": 5,
+   "status": "least_concern"
+  }
  },
  {
   "no": 80,
