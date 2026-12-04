@@ -2063,16 +2063,25 @@
   "name_ko": "표범물범",
   "name_zh": "豹海豹",
   "category": "実在・海",
-  "hook": "",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "hook": "アザラシを狩るほぼ唯一のアザラシ。最恐と呼ばれながら食事の約45%はオキアミという二刀流の頂点捕食者",
+  "status": "scheduled",
+  "date": "2027-01-22",
+  "youtube_url": "https://youtu.be/qH41oF77PN8",
   "region_ja": "南極半島",
   "region_en": "Antarctic Peninsula",
   "region_ko": "남극 반도",
   "region_zh": "南极半岛",
   "lat": -64.0,
-  "lng": -62.0
+  "lng": -62.0,
+  "hook_en": "Almost the only seal that hunts other seals — a two-way apex predator whose diet is still about 45 percent krill",
+  "hook_ko": "물범을 사냥하는 거의 유일한 물범. 최강이라 불리면서도 식사의 약 45%는 크릴인 이도류 정점 포식자",
+  "hook_zh": "几乎唯一会猎食海豹的海豹。被称为最凶,食物却约45%是磷虾的双面顶级掠食者",
+  "stats": {
+   "length_m": 3.5,
+   "weight_kg": 600,
+   "danger": 75,
+   "status": "least_concern"
+  }
  },
  {
   "no": 79,
