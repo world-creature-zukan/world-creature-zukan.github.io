@@ -2315,15 +2315,21 @@
     "name_zh": "鸵鸟",
     "category": "実在・鳥",
     "hook": "目玉は脳より大きい。キック一発でライオンも倒す",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "status": "scheduled",
+    "date": "2027-02-04",
+    "youtube_url": "https://youtu.be/gCnRWguaf6o",
     "region_ja": "南アフリカ・オウツフルン",
     "region_en": "Oudtshoorn, South Africa",
     "region_ko": "남아프리카 오우츠호른",
     "region_zh": "南非奥茨胡恩",
     "lat": -33.6,
-    "lng": 22.2
+    "lng": 22.2,
+    "stats": {
+      "length_m": 2.8,
+      "weight_kg": 156,
+      "danger": 40,
+      "status": "least_concern"
+    }
   },
   {
     "no": 89,
