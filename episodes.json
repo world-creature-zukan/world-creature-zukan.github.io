@@ -2339,15 +2339,21 @@
     "name_zh": "黑曼巴蛇",
     "category": "危険",
     "hook": "名前の由来は「口の中が真っ黒」。アフリカ最恐の毒ヘビ",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "status": "scheduled",
+    "date": "2027-02-05",
+    "youtube_url": "https://youtu.be/po5ou704EN0",
     "region_ja": "東アフリカ",
     "region_en": "East Africa",
     "region_ko": "동아프리카",
     "region_zh": "东非",
     "lat": -3.0,
-    "lng": 37.0
+    "lng": 37.0,
+    "stats": {
+      "length_m": 4.5,
+      "weight_kg": 1.6,
+      "danger": 100,
+      "status": "least_concern"
+    }
   },
   {
     "no": 90,
