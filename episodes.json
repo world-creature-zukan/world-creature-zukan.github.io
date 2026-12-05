@@ -2531,15 +2531,21 @@
   "name_zh": "游隼",
   "category": "実在・鳥",
   "hook": "急降下は時速390km超。目は人間よりはるかに高性能",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-13",
+  "youtube_url": "https://youtu.be/_h5WfDSg-v8",
   "region_ja": "北海道・知床",
   "region_en": "Shiretoko, Hokkaido",
   "region_ko": "홋카이도 시레토코",
   "region_zh": "北海道知床",
   "lat": 44.1,
-  "lng": 145.2
+  "lng": 145.2,
+  "stats": {
+   "length_m": 0.58,
+   "weight_kg": 1.5,
+   "danger": 30,
+   "status": "least_concern"
+  }
  },
  {
   "no": 98,
@@ -2549,15 +2555,21 @@
   "name_zh": "袋狼",
   "category": "絶滅",
   "hook": "イヌに似て実は有袋類。最後の1頭は動物園で死んだ",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-14",
+  "youtube_url": "https://youtu.be/cOM9wVMU5xM",
   "region_ja": "タスマニア島",
   "region_en": "Tasmania, Australia",
   "region_ko": "태즈메이니아섬",
   "region_zh": "塔斯马尼亚岛",
   "lat": -42.9,
-  "lng": 147.3
+  "lng": 147.3,
+  "stats": {
+   "length_m": 1.8,
+   "weight_kg": 16.7,
+   "danger": 10,
+   "status": "extinct"
+  }
  },
  {
   "no": 99,
