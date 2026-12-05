@@ -2291,15 +2291,21 @@
     "name_zh": "大海牛",
     "category": "絶滅",
     "hook": "発見からわずか27年で絶滅した「海の牛」",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "status": "scheduled",
+    "date": "2027-02-03",
+    "youtube_url": "https://youtu.be/zaokKQb_lY8",
     "region_ja": "ベーリング島",
     "region_en": "Bering Island, Russia",
     "region_ko": "베링섬",
     "region_zh": "白令岛",
     "lat": 55.2,
-    "lng": 166.25
+    "lng": 166.25,
+    "stats": {
+      "length_m": 9,
+      "weight_kg": 10000,
+      "danger": 10,
+      "status": "extinct"
+    }
   },
   {
     "no": 88,
