@@ -2579,15 +2579,21 @@
   "name_zh": "水熊虫",
   "category": "実在",
   "hook": "宇宙空間でも死なない最強生物。でも正体は身近なコケの中の住人",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-15",
+  "youtube_url": "https://youtu.be/0Rj_NB3WvJY",
   "region_ja": "南極・マクマード周辺",
   "region_en": "McMurdo, Antarctica",
   "region_ko": "남극 맥머도",
   "region_zh": "南极麦克默多",
   "lat": -77.8,
-  "lng": 166.7
+  "lng": 166.7,
+  "stats": {
+   "length_m": 0.0013,
+   "weight_kg": 1e-07,
+   "danger": 5,
+   "status": "extant"
+  }
  },
  {
   "no": 100,
