@@ -2195,15 +2195,21 @@
     "name_zh": "座头鲸",
     "category": "実在・海",
     "hook": "歌うクジラ。その歌は毎年アレンジされる「流行歌」",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "status": "scheduled",
+    "date": "2027-01-30",
+    "youtube_url": "https://youtu.be/OtgsI1d862o",
     "region_ja": "トンガ沖",
     "region_en": "Off Tonga",
     "region_ko": "통가 앞바다",
     "region_zh": "汤加近海",
     "lat": -21.1,
-    "lng": -175.2
+    "lng": -175.2,
+    "stats": {
+      "length_m": 18,
+      "weight_kg": 40000,
+      "danger": 10,
+      "status": "least_concern"
+    }
   },
   {
     "no": 84,
