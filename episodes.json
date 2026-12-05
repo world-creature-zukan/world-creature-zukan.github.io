@@ -2267,15 +2267,21 @@
     "name_zh": "大王酸浆鱿",
     "category": "深海",
     "hook": "ダイオウイカより重い。眼球は生物最大級",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "status": "scheduled",
+    "date": "2027-02-02",
+    "youtube_url": "https://youtu.be/UNIWQe43bc4",
     "region_ja": "ロス海",
     "region_en": "Ross Sea, Antarctica",
     "region_ko": "로스해",
     "region_zh": "罗斯海",
     "lat": -73.0,
-    "lng": 175.0
+    "lng": 175.0,
+    "stats": {
+      "length_m": 7,
+      "weight_kg": 495,
+      "danger": 30,
+      "status": "extant"
+    }
   },
   {
     "no": 87,
