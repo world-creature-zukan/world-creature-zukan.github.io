@@ -2243,15 +2243,21 @@
     "name_zh": "猎豹",
     "category": "実在・陸",
     "hook": "最速の陸上動物なのに狩りの成功率は約半分。しかもほとんど鳴けない",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "status": "scheduled",
+    "date": "2027-02-01",
+    "youtube_url": "https://youtu.be/UhdWz3qmSqU",
     "region_ja": "ナミビア",
     "region_en": "Namibia",
     "region_ko": "나미비아",
     "region_zh": "纳米比亚",
     "lat": -22.6,
-    "lng": 17.1
+    "lng": 17.1,
+    "stats": {
+      "length_m": 1.5,
+      "weight_kg": 72,
+      "danger": 20,
+      "status": "vulnerable"
+    }
   },
   {
     "no": 86,
