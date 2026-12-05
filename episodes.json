@@ -2219,15 +2219,21 @@
     "name_zh": "邓氏鱼",
     "category": "古代・海",
     "hook": "歯の代わりに骨の刃。顎の開閉は0.02秒",
-    "status": "planned",
-    "date": null,
-    "youtube_url": null,
+    "status": "scheduled",
+    "date": "2027-01-31",
+    "youtube_url": "https://youtu.be/3zuxDTGQMr8",
     "region_ja": "米・オハイオ州クリーブランド",
     "region_en": "Cleveland, Ohio, USA",
     "region_ko": "미국 오하이오 클리블랜드",
     "region_zh": "美国俄亥俄州克利夫兰",
     "lat": 41.5,
-    "lng": -81.7
+    "lng": -81.7,
+    "stats": {
+      "length_m": 4.1,
+      "weight_kg": 1800,
+      "danger": 90,
+      "status": "extinct"
+    }
   },
   {
     "no": 85,
