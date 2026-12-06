@@ -2747,15 +2747,21 @@
   "name_zh": "海蝎子",
   "category": "古代・海",
   "hook": "2.5m級の古代の海の支配者。サソリと名乗りつつ海にいた",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-22",
+  "youtube_url": "https://youtu.be/1redm4_g5E0",
   "region_ja": "米・ニューヨーク州",
   "region_en": "New York State, USA",
   "region_ko": "미국 뉴욕주",
   "region_zh": "美国纽约州",
   "lat": 43.0,
-  "lng": -75.0
+  "lng": -75.0,
+  "stats": {
+   "length_m": 2.46,
+   "weight_kg": 150,
+   "danger": 85,
+   "status": "extinct"
+  }
  },
  {
   "no": 107,
