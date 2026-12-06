@@ -2795,15 +2795,21 @@
   "name_zh": "恐鸟",
   "category": "絶滅",
   "hook": "飛べない巨鳥。人類到達から数百年で姿を消した",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-24",
+  "youtube_url": "https://youtu.be/EwrDtK944DE",
   "region_ja": "ニュージーランド南島",
   "region_en": "South Island, New Zealand",
   "region_ko": "뉴질랜드 남섬",
   "region_zh": "新西兰南岛",
   "lat": -43.5,
-  "lng": 170.0
+  "lng": 170.0,
+  "stats": {
+   "length_m": 3.6,
+   "weight_kg": 250,
+   "danger": 20,
+   "status": "extinct"
+  }
  },
  {
   "no": 109,
@@ -2813,15 +2819,21 @@
   "name_zh": "捕鸟蛛",
   "category": "危険",
   "hook": "最大種は小鳥も食べる。でも毒より怖いのは腹部の「刺激毛」",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-25",
+  "youtube_url": "https://youtu.be/hCCBua4Uin4",
   "region_ja": "米・アリゾナ州の砂漠",
   "region_en": "Arizona Desert, USA",
   "region_ko": "미국 애리조나 사막",
   "region_zh": "美国亚利桑那沙漠",
   "lat": 33.7,
-  "lng": -112.0
+  "lng": -112.0,
+  "stats": {
+   "length_m": 0.28,
+   "weight_kg": 0.175,
+   "danger": 35,
+   "status": "extant"
+  }
  },
  {
   "no": 110,
@@ -2831,15 +2843,21 @@
   "name_zh": "麒麟",
   "category": "伝説",
   "hook": "接点：明の時代、実物のキリンが「麒麟」として宮廷に献上された史実",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-26",
+  "youtube_url": "https://youtu.be/5JVHBkG-KBs",
   "region_ja": "中国・山東省曲阜",
   "region_en": "Qufu, Shandong, China",
   "region_ko": "중국 산둥 취푸",
   "region_zh": "中国山东曲阜",
   "lat": 35.6,
-  "lng": 116.98
+  "lng": 116.98,
+  "stats": {
+   "length_m": 5.5,
+   "weight_kg": 1900,
+   "danger": 25,
+   "status": "legend"
+  }
  },
  {
   "no": 111,
@@ -2849,15 +2867,21 @@
   "name_zh": "灰狼",
   "category": "実在・陸",
   "hook": "群れの正体は「家族」。リーダーは親夫婦",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-27",
+  "youtube_url": "https://youtu.be/yp9nUL4p2c4",
   "region_ja": "米・イエローストーン",
   "region_en": "Yellowstone, USA",
   "region_ko": "미국 옐로스톤",
   "region_zh": "美国黄石",
   "lat": 44.6,
-  "lng": -110.5
+  "lng": -110.5,
+  "stats": {
+   "length_m": 2.0,
+   "weight_kg": 67,
+   "danger": 45,
+   "status": "least_concern"
+  }
  },
  {
   "no": 112,
@@ -2867,15 +2891,21 @@
   "name_zh": "鱼龙",
   "category": "古代・海",
   "hook": "魚そっくりの爬虫類。赤ちゃんを産む姿の化石が見つかっている",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-28",
+  "youtube_url": "https://youtu.be/LMYJx3a79O4",
   "region_ja": "英国・ライムリージス",
   "region_en": "Lyme Regis, England",
   "region_ko": "영국 라임리지스",
   "region_zh": "英国莱姆里季斯",
   "lat": 50.72,
-  "lng": -2.93
+  "lng": -2.93,
+  "stats": {
+   "length_m": 2.0,
+   "weight_kg": 90,
+   "danger": 35,
+   "status": "extinct"
+  }
  },
  {
   "no": 113,
@@ -2885,15 +2915,21 @@
   "name_zh": "帝企鹅",
   "category": "実在・鳥",
   "hook": "マイナス60度のブリザードで卵を守る、鳥類最過酷の子育て",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-01",
+  "youtube_url": "https://youtu.be/sTLGmLCtWmk",
   "region_ja": "南極・アトカ湾",
   "region_en": "Atka Bay, Antarctica",
   "region_ko": "남극 아트카만",
   "region_zh": "南极阿特卡湾",
   "lat": -70.6,
-  "lng": -7.8
+  "lng": -7.8,
+  "stats": {
+   "length_m": 1.22,
+   "weight_kg": 45,
+   "danger": 5,
+   "status": "endangered"
+  }
  },
  {
   "no": 114,
@@ -2903,15 +2939,21 @@
   "name_zh": "网纹蟒",
   "category": "危険",
   "hook": "世界最長のヘビ。人を丸呑みした記録が実在する",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-02",
+  "youtube_url": "https://youtu.be/TIaqtssXA48",
   "region_ja": "ミャンマー",
   "region_en": "Myanmar",
   "region_ko": "미얀마",
   "region_zh": "缅甸",
   "lat": 21.9,
-  "lng": 95.95
+  "lng": 95.95,
+  "stats": {
+   "length_m": 7.67,
+   "weight_kg": 158.8,
+   "danger": 90,
+   "status": "least_concern"
+  }
  },
  {
   "no": 115,
@@ -2921,15 +2963,21 @@
   "name_zh": "大王具足虫",
   "category": "深海",
   "hook": "深海の掃除屋。数年間、何も食べずに生きた記録がある",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-03",
+  "youtube_url": "https://youtu.be/CX_4NyQy6pc",
   "region_ja": "駿河湾の深海",
   "region_en": "Deep Suruga Bay, Japan",
   "region_ko": "스루가만 심해",
   "region_zh": "骏河湾深海",
   "lat": 34.5,
-  "lng": 138.6
+  "lng": 138.6,
+  "stats": {
+   "length_m": 0.15,
+   "weight_kg": 0.1,
+   "danger": 5,
+   "status": "extant"
+  }
  },
  {
   "no": 116,
@@ -2939,15 +2987,21 @@
   "name_zh": "黑猩猩",
   "category": "実在・陸",
   "hook": "道具を使い、群れ同士で「戦争」もする人間の隣人",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-04",
+  "youtube_url": "https://youtu.be/G3f-WR7aEB8",
   "region_ja": "タンザニア・ゴンベ",
   "region_en": "Gombe, Tanzania",
   "region_ko": "탄자니아 곰베",
   "region_zh": "坦桑尼亚贡贝",
   "lat": -4.7,
-  "lng": 29.63
+  "lng": 29.63,
+  "stats": {
+   "length_m": 1.6,
+   "weight_kg": 70,
+   "danger": 60,
+   "status": "endangered"
+  }
  },
  {
   "no": 117,
