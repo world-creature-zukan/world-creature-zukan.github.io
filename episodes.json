@@ -2723,15 +2723,21 @@
   "name_zh": "火烈鸟",
   "category": "実在・鳥",
   "hook": "生まれた時は灰色。ピンクは食べ物で染まる色",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-21",
+  "youtube_url": "https://youtu.be/xj6Vti6YzrQ",
   "region_ja": "ケニア・ナクル湖",
   "region_en": "Lake Nakuru, Kenya",
   "region_ko": "케냐 나쿠루호",
   "region_zh": "肯尼亚纳库鲁湖",
   "lat": -0.37,
-  "lng": 36.08
+  "lng": 36.08,
+  "stats": {
+   "length_m": 1.5,
+   "weight_kg": 4,
+   "danger": 5,
+   "status": "least_concern"
+  }
  },
  {
   "no": 106,
