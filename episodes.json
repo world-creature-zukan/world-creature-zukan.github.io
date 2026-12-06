@@ -2771,15 +2771,21 @@
   "name_zh": "白鲸",
   "category": "実在・海",
   "hook": "「海のカナリア」。顔の表情を変えられるクジラ",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-23",
+  "youtube_url": "https://youtu.be/2vg_K0T2-oU",
   "region_ja": "カナダ・セントローレンス川",
   "region_en": "St. Lawrence River, Canada",
   "region_ko": "캐나다 세인트로렌스강",
   "region_zh": "加拿大圣劳伦斯河",
   "lat": 48.1,
-  "lng": -69.7
+  "lng": -69.7,
+  "stats": {
+   "length_m": 5.5,
+   "weight_kg": 1600,
+   "danger": 5,
+   "status": "least_concern"
+  }
  },
  {
   "no": 108,
