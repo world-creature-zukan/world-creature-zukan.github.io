@@ -2675,15 +2675,21 @@
   "name_zh": "桶眼鱼",
   "category": "深海",
   "hook": "頭が透明で、中の筒状の目が回転する",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-19",
+  "youtube_url": "https://youtu.be/kQOBPEVEnrY",
   "region_ja": "米・カリフォルニア沖モントレー湾",
   "region_en": "Monterey Bay, USA",
   "region_ko": "미국 몬터레이만",
   "region_zh": "美国蒙特雷湾",
   "lat": 36.6,
-  "lng": -122.0
+  "lng": -122.0,
+  "stats": {
+   "length_m": 0.15,
+   "weight_kg": 0.042,
+   "danger": 5,
+   "status": "extant"
+  }
  },
  {
   "no": 104,
