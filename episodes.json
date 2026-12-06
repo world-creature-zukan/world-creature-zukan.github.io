@@ -2699,15 +2699,21 @@
   "name_zh": "内陆太攀蛇",
   "category": "危険",
   "hook": "世界最強クラスの毒を持つのに、人を噛んだ記録はほぼない内陸の主",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-20",
+  "youtube_url": "https://youtu.be/dfyT8V0LmOU",
   "region_ja": "オーストラリア・チャネルカントリー",
   "region_en": "Channel Country, Australia",
   "region_ko": "호주 채널 컨트리",
   "region_zh": "澳大利亚海峡地区",
   "lat": -26.5,
-  "lng": 141.0
+  "lng": 141.0,
+  "stats": {
+   "length_m": 2.5,
+   "weight_kg": 2,
+   "danger": 90,
+   "status": "least_concern"
+  }
  },
  {
   "no": 105,
