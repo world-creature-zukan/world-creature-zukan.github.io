@@ -2603,15 +2603,21 @@
   "name_zh": "克拉肯",
   "category": "伝説",
   "hook": "接点：ダイオウイカ（No.001）。船を沈める巨大イカ伝説の「本体」を、伝説側から総ざらいする節目の単独回",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-16",
+  "youtube_url": "https://youtu.be/y8-MCsXA1A8",
   "region_ja": "ノルウェー海",
   "region_en": "Norwegian Sea",
   "region_ko": "노르웨이해",
   "region_zh": "挪威海",
   "lat": 64.0,
-  "lng": 0.0
+  "lng": 0.0,
+  "stats": {
+   "length_m": 12,
+   "weight_kg": 275,
+   "danger": 90,
+   "status": "legend"
+  }
  },
  {
   "no": 101,
@@ -2621,15 +2627,21 @@
   "name_zh": "梁龙",
   "category": "古代",
   "hook": "全長は最長クラスでも体重は軽い。首と尾は鞭のように使えた？",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-17",
+  "youtube_url": "https://youtu.be/OqavH4Y0AtI",
   "region_ja": "米・ワイオミング州",
   "region_en": "Wyoming, USA",
   "region_ko": "미국 와이오밍주",
   "region_zh": "美国怀俄明州",
   "lat": 41.9,
-  "lng": -106.0
+  "lng": -106.0,
+  "stats": {
+   "length_m": 26,
+   "weight_kg": 14800,
+   "danger": 40,
+   "status": "extinct"
+  }
  },
  {
   "no": 102,
