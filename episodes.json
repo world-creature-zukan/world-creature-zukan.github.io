@@ -2651,15 +2651,21 @@
   "name_zh": "袋鼠",
   "category": "実在・陸",
   "hook": "実は後ろに進めない。前進しかできない体の設計",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-02-18",
+  "youtube_url": "https://youtu.be/bhqHkSpLbMY",
   "region_ja": "オーストラリア中部",
   "region_en": "Central Australia",
   "region_ko": "호주 중부",
   "region_zh": "澳大利亚中部",
   "lat": -25.8,
-  "lng": 133.8
+  "lng": 133.8,
+  "stats": {
+   "length_m": 2.4,
+   "weight_kg": 92,
+   "danger": 35,
+   "status": "least_concern"
+  }
  },
  {
   "no": 103,
