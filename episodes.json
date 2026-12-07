@@ -3251,15 +3251,21 @@
   "name_zh": "巨口鲨",
   "category": "深海",
   "hook": "1976年に偶然見つかった「口だけ巨大」なサメ。新種発見はつい最近の話",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-15",
+  "youtube_url": "https://youtu.be/b5qp-0x33x0",
   "region_ja": "ハワイ沖",
   "region_en": "Off Hawaii, USA",
   "region_ko": "하와이 앞바다",
   "region_zh": "夏威夷近海",
   "lat": 21.5,
-  "lng": -157.9
+  "lng": -157.9,
+  "stats": {
+   "length_m": 7.1,
+   "weight_kg": 1215,
+   "danger": 10,
+   "status": "least_concern"
+  }
  },
  {
   "no": 128,
