@@ -3179,15 +3179,21 @@
   "name_zh": "Honedon",
   "category": "オリジナル",
   "hook": "骨しか食べない巨大な鳥。骨を落として割るヒゲワシの実在の生態が土台",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-12",
+  "youtube_url": "https://youtu.be/9dh_7JjPBTc",
   "region_ja": "日本海溝の深海",
   "region_en": "Japan Trench Deep Sea",
   "region_ko": "일본 해구 심해",
   "region_zh": "日本海沟深海",
   "lat": 34.5,
-  "lng": 141.8
+  "lng": 141.8,
+  "stats": {
+   "length_m": 7.0,
+   "weight_kg": 70,
+   "danger": 50,
+   "status": "original"
+  }
  },
  {
   "no": 125,
