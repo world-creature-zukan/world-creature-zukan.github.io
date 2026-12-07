@@ -3011,15 +3011,21 @@
   "name_zh": "巨脉蜻蜓",
   "category": "古代",
   "hook": "翼を広げると70cm超。酸素濃度が高い世界にいたジャンボトンボ",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-05",
+  "youtube_url": "https://youtu.be/vhGIPdO32FY",
   "region_ja": "フランス・コマントリー",
   "region_en": "Commentry, France",
   "region_ko": "프랑스 코망트리",
   "region_zh": "法国科芒特里",
   "lat": 46.29,
-  "lng": 2.74
+  "lng": 2.74,
+  "stats": {
+   "length_m": 0.7,
+   "weight_kg": 0.15,
+   "danger": 40,
+   "status": "extinct"
+  }
  },
  {
   "no": 118,
