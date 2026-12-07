@@ -3203,15 +3203,21 @@
   "name_zh": "三叶虫",
   "category": "古代・海",
   "hook": "3億年近く海を支配した最古の成功者。種類は2万種超",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-13",
+  "youtube_url": "https://youtu.be/bGf1W3yjvIY",
   "region_ja": "モロッコ",
   "region_en": "Morocco",
   "region_ko": "모로코",
   "region_zh": "摩洛哥",
   "lat": 30.9,
-  "lng": -6.0
+  "lng": -6.0,
+  "stats": {
+   "length_m": 0.72,
+   "weight_kg": 7,
+   "danger": 5,
+   "status": "extinct"
+  }
  },
  {
   "no": 126,
@@ -3221,15 +3227,21 @@
   "name_zh": "鸮鹦鹉",
   "category": "実在・鳥",
   "hook": "飛べないオウム。寿命は90年超とも。繁殖は数年に一度",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-14",
+  "youtube_url": "https://youtu.be/oM23D0KAXdo",
   "region_ja": "ニュージーランド・コッドフィッシュ島",
   "region_en": "Codfish Island, New Zealand",
   "region_ko": "뉴질랜드 코드피시섬",
   "region_zh": "新西兰科德菲什岛",
   "lat": -46.77,
-  "lng": 167.63
+  "lng": 167.63,
+  "stats": {
+   "length_m": 0.64,
+   "weight_kg": 4,
+   "danger": 5,
+   "status": "endangered"
+  }
  },
  {
   "no": 127,
