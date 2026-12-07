@@ -3059,15 +3059,21 @@
   "name_zh": "鹦鹉螺",
   "category": "実在・海",
   "hook": "アンモナイトの生き残り。殻の中身は浮力タンク",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-07",
+  "youtube_url": "https://youtu.be/1UmMeQhX1nI",
   "region_ja": "パラオ沖",
   "region_en": "Off Palau",
   "region_ko": "팔라우 앞바다",
   "region_zh": "帕劳近海",
   "lat": 7.5,
-  "lng": 134.58
+  "lng": 134.58,
+  "stats": {
+   "length_m": 0.25,
+   "weight_kg": 1.0,
+   "danger": 5,
+   "status": "endangered"
+  }
  },
  {
   "no": 120,
