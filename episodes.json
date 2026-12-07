@@ -3443,15 +3443,21 @@
   "name_zh": "虎斑颈槽蛇",
   "category": "身近な危険",
   "hook": "牙の毒に加え、首の毒腺にヒキガエルから盗んだ毒を貯める二重武装",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-23",
+  "youtube_url": "https://youtu.be/KwAJpklVXGg",
   "region_ja": "日本・関東",
   "region_en": "Kanto, Japan",
   "region_ko": "일본 간토",
   "region_zh": "日本关东",
   "lat": 36.0,
-  "lng": 139.9
+  "lng": 139.9,
+  "stats": {
+   "length_m": 1.5,
+   "weight_kg": 0.4,
+   "danger": 80,
+   "status": "least_concern"
+  }
  },
  {
   "no": 136,
