@@ -3275,15 +3275,21 @@
   "name_zh": "骆驼",
   "category": "実在・陸",
   "hook": "コブの中身は水ではなく脂肪。水なしで生き抜く体の仕組み",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-16",
+  "youtube_url": "https://youtu.be/UVu8K32Z6JQ",
   "region_ja": "サハラ砂漠",
   "region_en": "Sahara Desert",
   "region_ko": "사하라 사막",
   "region_zh": "撒哈拉沙漠",
   "lat": 23.4,
-  "lng": 12.6
+  "lng": 12.6,
+  "stats": {
+   "length_m": 3.5,
+   "weight_kg": 690,
+   "danger": 20,
+   "status": "extant"
+  }
  },
  {
   "no": 129,
@@ -3293,15 +3299,21 @@
   "name_zh": "哈斯特鹰",
   "category": "絶滅",
   "hook": "モアを狩った史上最大級のワシ。人間をも襲った？",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-17",
+  "youtube_url": "https://youtu.be/TlGKZdtPO1w",
   "region_ja": "ニュージーランド南島",
   "region_en": "South Island, New Zealand",
   "region_ko": "뉴질랜드 남섬",
   "region_zh": "新西兰南岛",
   "lat": -44.0,
-  "lng": 169.5
+  "lng": 169.5,
+  "stats": {
+   "length_m": 2.6,
+   "weight_kg": 15,
+   "danger": 80,
+   "status": "extinct"
+  }
  },
  {
   "no": 130,
@@ -3311,15 +3323,21 @@
   "name_zh": "许德拉",
   "category": "伝説",
   "hook": "接点：実在の淡水生物ヒドラ（学名そのもの）。切っても再生する不老の体が名前の由来",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-18",
+  "youtube_url": "https://youtu.be/3IM7-ONZ3DI",
   "region_ja": "ギリシャ・レルナ湖",
   "region_en": "Lake Lerna, Greece",
   "region_ko": "그리스 레르나호",
   "region_zh": "希腊勒拿湖",
   "lat": 37.55,
-  "lng": 22.72
+  "lng": 22.72,
+  "stats": {
+   "length_m": 0.03,
+   "weight_kg": 2.4e-05,
+   "danger": 60,
+   "status": "legend"
+  }
  },
  {
   "no": 131,
@@ -3329,15 +3347,21 @@
   "name_zh": "日本大鲵",
   "category": "実在",
   "hook": "実は鳴く。30年以上生きる日本最大の両生類",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-19",
+  "youtube_url": "https://youtu.be/djCdKvgexKk",
   "region_ja": "岐阜県・長良川",
   "region_en": "Nagara River, Gifu, Japan",
   "region_ko": "기후현 나가라강",
   "region_zh": "岐阜县长良川",
   "lat": 35.4,
-  "lng": 136.9
+  "lng": 136.9,
+  "stats": {
+   "length_m": 1.36,
+   "weight_kg": 26.3,
+   "danger": 20,
+   "status": "vulnerable"
+  }
  },
  {
   "no": 132,
@@ -3347,15 +3371,21 @@
   "name_zh": "食肉牛龙",
   "category": "古代",
   "hook": "角を持つ肉食恐竜。腕はティラノサウルスよりさらに退化していた",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-20",
+  "youtube_url": "https://youtu.be/MnCb-1xdNrA",
   "region_ja": "アルゼンチン・パタゴニア",
   "region_en": "Patagonia, Argentina",
   "region_ko": "아르헨티나 파타고니아",
   "region_zh": "阿根廷巴塔哥尼亚",
   "lat": -45.6,
-  "lng": -67.5
+  "lng": -67.5,
+  "stats": {
+   "length_m": 7.8,
+   "weight_kg": 1500,
+   "danger": 60,
+   "status": "extinct"
+  }
  },
  {
   "no": 133,
@@ -3365,15 +3395,21 @@
   "name_zh": "刺猬",
   "category": "実在・陸",
   "hook": "針は毛が変化したもの。その針と毒への耐性で天敵知らず",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-21",
+  "youtube_url": "https://youtu.be/b9Hs_c3tKUs",
   "region_ja": "英国",
   "region_en": "United Kingdom",
   "region_ko": "영국",
   "region_zh": "英国",
   "lat": 52.5,
-  "lng": -1.5
+  "lng": -1.5,
+  "stats": {
+   "length_m": 0.3,
+   "weight_kg": 2,
+   "danger": 5,
+   "status": "extant"
+  }
  },
  {
   "no": 134,
@@ -3383,15 +3419,21 @@
   "name_zh": "皱鳃鲨",
   "category": "深海",
   "hook": "ウナギのようなサメ。原始的な姿を残す「生きた化石」",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-22",
+  "youtube_url": "https://youtu.be/ED1MGvOy6Rg",
   "region_ja": "駿河湾",
   "region_en": "Suruga Bay, Japan",
   "region_ko": "스루가만",
   "region_zh": "骏河湾",
   "lat": 34.7,
-  "lng": 138.95
+  "lng": 138.95,
+  "stats": {
+   "length_m": 2.0,
+   "weight_kg": 10,
+   "danger": 25,
+   "status": "least_concern"
+  }
  },
  {
   "no": 135,
