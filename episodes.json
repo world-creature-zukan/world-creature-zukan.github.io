@@ -3035,15 +3035,21 @@
   "name_zh": "象鸟",
   "category": "絶滅",
   "hook": "体重は最大級の鳥類。卵1個でオムレツ何人前分？",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-06",
+  "youtube_url": "https://youtu.be/k8JjmqhbQso",
   "region_ja": "マダガスカル島",
   "region_en": "Madagascar",
   "region_ko": "마다가스카르",
   "region_zh": "马达加斯加",
   "lat": -19.0,
-  "lng": 47.0
+  "lng": 47.0,
+  "stats": {
+   "length_m": 3.0,
+   "weight_kg": 860,
+   "danger": 20,
+   "status": "extinct"
+  }
  },
  {
   "no": 119,
