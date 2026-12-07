@@ -3083,15 +3083,21 @@
   "name_zh": "刻耳柏洛斯",
   "category": "伝説",
   "hook": "接点：実在する多頭症の動物たち（双頭のヘビやカメ）。三つ頭を生物学で検証する",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-08",
+  "youtube_url": "https://youtu.be/MANVCFwQLY0",
   "region_ja": "ギリシャ・マタパン岬",
   "region_en": "Cape Matapan, Greece",
   "region_ko": "그리스 마타판 곶",
   "region_zh": "希腊马塔潘角",
   "lat": 36.4,
-  "lng": 22.48
+  "lng": 22.48,
+  "stats": {
+   "length_m": 2.51,
+   "weight_kg": 155.6,
+   "danger": 90,
+   "status": "legend"
+  }
  },
  {
   "no": 121,
@@ -3101,15 +3107,21 @@
   "name_zh": "副栉龙",
   "category": "古代",
   "hook": "頭の長いトサカは楽器だった。低音を響かせる共鳴管",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-09",
+  "youtube_url": "https://youtu.be/JjtMs_ETszU",
   "region_ja": "米・ニューメキシコ州",
   "region_en": "New Mexico, USA",
   "region_ko": "미국 뉴멕시코주",
   "region_zh": "美国新墨西哥州",
   "lat": 36.7,
-  "lng": -107.9
+  "lng": -107.9,
+  "stats": {
+   "length_m": 9.5,
+   "weight_kg": 2500,
+   "danger": 20,
+   "status": "extinct"
+  }
  },
  {
   "no": 122,
@@ -3119,15 +3131,21 @@
   "name_zh": "斑马",
   "category": "実在・陸",
   "hook": "縞模様は1頭ごとに違う。白地に黒縞か、黒地に白縞か",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-10",
+  "youtube_url": "https://youtu.be/2QQTXlGT47U",
   "region_ja": "ナミビア・エトーシャ",
   "region_en": "Etosha, Namibia",
   "region_ko": "나미비아 에토샤",
   "region_zh": "纳米比亚埃托沙",
   "lat": -18.85,
-  "lng": 16.33
+  "lng": 16.33,
+  "stats": {
+   "length_m": 2.46,
+   "weight_kg": 385,
+   "danger": 40,
+   "status": "extant"
+  }
  },
  {
   "no": 123,
@@ -3137,15 +3155,21 @@
   "name_zh": "鲨齿龙",
   "category": "古代",
   "hook": "ティラノサウルスを上回るサイズとも言われる最大級の肉食恐竜",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-11",
+  "youtube_url": "https://youtu.be/UUddQpAxD3o",
   "region_ja": "エジプト・バハリヤ",
   "region_en": "Bahariya, Egypt",
   "region_ko": "이집트 바하리야",
   "region_zh": "埃及拜哈里耶",
   "lat": 28.35,
-  "lng": 28.95
+  "lng": 28.95,
+  "stats": {
+   "length_m": 12.5,
+   "weight_kg": 6173,
+   "danger": 85,
+   "status": "extinct"
+  }
  },
  {
   "no": 124,
