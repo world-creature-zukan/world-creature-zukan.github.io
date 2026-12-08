@@ -3659,15 +3659,21 @@
   "name_zh": "蓝鳍金枪鱼",
   "category": "実在・海",
   "hook": "体温を保てる魚。泳ぎ続けないと生きられない高速設計",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-04-01",
+  "youtube_url": "https://youtu.be/Uz_Chfwbyzo",
   "region_ja": "地中海",
   "region_en": "Mediterranean Sea",
   "region_ko": "지중해",
   "region_zh": "地中海",
   "lat": 38.0,
-  "lng": 15.0
+  "lng": 15.0,
+  "stats": {
+   "length_m": 4.58,
+   "weight_kg": 684,
+   "danger": 10,
+   "status": "least_concern"
+  }
  },
  {
   "no": 145,
