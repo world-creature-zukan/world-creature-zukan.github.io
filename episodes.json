@@ -3563,15 +3563,21 @@
   "name_zh": "米诺陶洛斯",
   "category": "伝説",
   "hook": "接点：クレタ島の雄牛崇拝とミノア文明の宮殿遺跡。迷宮伝説の実在の舞台",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-28",
+  "youtube_url": "https://youtu.be/yly7zAjz3lk",
   "region_ja": "ギリシャ・クレタ島クノッソス",
   "region_en": "Knossos, Crete, Greece",
   "region_ko": "그리스 크레타 크노소스",
   "region_zh": "希腊克里特岛克诺索斯",
   "lat": 35.3,
-  "lng": 25.16
+  "lng": 25.16,
+  "stats": {
+   "length_m": 1.8,
+   "weight_kg": 1000,
+   "danger": 85,
+   "status": "legend"
+  }
  },
  {
   "no": 141,
@@ -3581,15 +3587,21 @@
   "name_zh": "恐爪龙",
   "category": "古代",
   "hook": "「ラプトル」のモデル。鉤爪の一撃と群れ狩りの証拠",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-29",
+  "youtube_url": "https://youtu.be/T-PLjv7d4MM",
   "region_ja": "米・モンタナ州",
   "region_en": "Montana, USA",
   "region_ko": "미국 몬태나주",
   "region_zh": "美国蒙大拿州",
   "lat": 46.5,
-  "lng": -107.5
+  "lng": -107.5,
+  "stats": {
+   "length_m": 3.4,
+   "weight_kg": 73,
+   "danger": 60,
+   "status": "extinct"
+  }
  },
  {
   "no": 142,
