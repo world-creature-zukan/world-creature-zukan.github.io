@@ -3491,15 +3491,21 @@
   "name_zh": "节胸蜈蚣",
   "category": "古代",
   "hook": "2.6mの巨大ヤスデ。史上最大の陸上無脊椎動物",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-25",
+  "youtube_url": "https://youtu.be/qcXFdS9QrFU",
   "region_ja": "ドイツ・ザクセン",
   "region_en": "Saxony, Germany",
   "region_ko": "독일 작센",
   "region_zh": "德国萨克森",
   "lat": 51.1,
-  "lng": 13.7
+  "lng": 13.7,
+  "stats": {
+   "length_m": 2.63,
+   "weight_kg": 50,
+   "danger": 10,
+   "status": "extinct"
+  }
  },
  {
   "no": 138,
