@@ -3515,15 +3515,21 @@
   "name_zh": "食火鸡",
   "category": "実在・鳥",
   "hook": "「世界で最も危険な鳥」。恐竜のような足と鋭い爪",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-26",
+  "youtube_url": "https://youtu.be/cJXw1tU5PMI",
   "region_ja": "オーストラリア・クイーンズランド",
   "region_en": "Queensland, Australia",
   "region_ko": "호주 퀸즐랜드",
   "region_zh": "澳大利亚昆士兰",
   "lat": -17.2,
-  "lng": 145.8
+  "lng": 145.8,
+  "stats": {
+   "length_m": 1.8,
+   "weight_kg": 58.5,
+   "danger": 55,
+   "status": "least_concern"
+  }
  },
  {
   "no": 139,
