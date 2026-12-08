@@ -3467,15 +3467,21 @@
   "name_zh": "绿海龟",
   "category": "実在・海",
   "hook": "性別は砂の温度で決まる。生まれた浜に戻る航法の謎",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-24",
+  "youtube_url": "https://youtu.be/vZ6c6ojo8-g",
   "region_ja": "沖縄・慶良間諸島",
   "region_en": "Kerama Islands, Okinawa",
   "region_ko": "오키나와 케라마 제도",
   "region_zh": "冲绳庆良间群岛",
   "lat": 26.2,
-  "lng": 127.35
+  "lng": 127.35,
+  "stats": {
+   "length_m": 1.53,
+   "weight_kg": 395,
+   "danger": 10,
+   "status": "least_concern"
+  }
  },
  {
   "no": 137,
