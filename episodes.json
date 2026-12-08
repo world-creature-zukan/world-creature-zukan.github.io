@@ -3539,15 +3539,21 @@
   "name_zh": "旅鸽",
   "category": "絶滅",
   "hook": "50億羽いたのに、わずか数十年で絶滅した鳥",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-27",
+  "youtube_url": "https://youtu.be/3FIjqIoW0JQ",
   "region_ja": "米・オハイオ州シンシナティ",
   "region_en": "Cincinnati, Ohio, USA",
   "region_ko": "미국 오하이오 신시내티",
   "region_zh": "美国俄亥俄州辛辛那提",
   "lat": 39.1,
-  "lng": -84.5
+  "lng": -84.5,
+  "stats": {
+   "length_m": 0.42,
+   "weight_kg": 0.3,
+   "danger": 5,
+   "status": "extinct"
+  }
  },
  {
   "no": 140,
