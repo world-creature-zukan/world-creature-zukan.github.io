@@ -3635,15 +3635,21 @@
   "name_zh": "吞鳗",
   "category": "深海",
   "hook": "口が体の半分以上開く。自分より大きな獲物も丸呑み",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-31",
+  "youtube_url": "https://youtu.be/G62fIj_D4Yo",
   "region_ja": "北大西洋の深海",
   "region_en": "Deep North Atlantic",
   "region_ko": "북대서양 심해",
   "region_zh": "北大西洋深海",
   "lat": 20.0,
-  "lng": -38.0
+  "lng": -38.0,
+  "stats": {
+   "length_m": 1.0,
+   "weight_kg": 1.3,
+   "danger": 5,
+   "status": "least_concern"
+  }
  },
  {
   "no": 144,
