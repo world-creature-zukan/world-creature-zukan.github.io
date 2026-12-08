@@ -3611,15 +3611,21 @@
   "name_zh": "日本猕猴",
   "category": "実在・陸",
   "hook": "温泉に入るサル。群れには厳格な順位と受け継がれる文化がある",
-  "status": "planned",
-  "date": null,
-  "youtube_url": null,
+  "status": "scheduled",
+  "date": "2027-03-30",
+  "youtube_url": "https://youtu.be/2Txdd8ADCfw",
   "region_ja": "長野県・地獄谷",
   "region_en": "Jigokudani, Nagano, Japan",
   "region_ko": "나가노현 지고쿠다니",
   "region_zh": "长野县地狱谷",
   "lat": 36.73,
-  "lng": 138.46
+  "lng": 138.46,
+  "stats": {
+   "length_m": 0.57,
+   "weight_kg": 11.3,
+   "danger": 25,
+   "status": "least_concern"
+  }
  },
  {
   "no": 143,
