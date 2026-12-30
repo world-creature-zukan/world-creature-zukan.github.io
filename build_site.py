@@ -944,7 +944,7 @@ def name_of(e, lang):
 def hook_of(e, lang):
     if lang == "ja":
         return e.get("hook") or ""
-    return e.get(f"hook_{lang}") or ""
+    return e.get(f"hook_{lang}") or e.get("hook") or ""
 
 
 def episode_view(e, lang):
