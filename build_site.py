@@ -146,17 +146,17 @@ CHIP_LABEL = {k: {"ja": k, **CAT_MAP[k]} for k in CHIP_KEYS}
 LANGS = {
     "ja": {
         "site_name": "世界クリーチャー図鑑",
-        "title": "世界クリーチャー図鑑｜本当にいる生き物300体！深海・古代・危険・UMAを毎日動画で紹介",
-        "desc": "YouTubeチャンネル「世界クリーチャー図鑑」の公式サイト。深海・古代・危険・UMA・伝説・オリジナルまで、本当にいる（かもしれない）生き物300体を毎日1本ずつ動画で解き明かします。全300体の図鑑データと公開スケジュールを掲載。",
+        "title": "世界クリーチャー図鑑｜本当にいる生き物300体！深海・古代・危険・UMAの全300話収録",
+        "desc": "YouTubeチャンネル「世界クリーチャー図鑑」の公式サイト。深海・古代・危険・UMA・伝説・オリジナルまで、本当にいる（かもしれない）生き物300体を動画で解き明かす図鑑です。全300話を収録し、各話の解説・スペック・生息地マップを掲載しています。",
         "catch": '本当にいる生き物、<span class="n300">300体</span>。',
-        "sub": "深海・古代・危険・UMA・伝説――名前は知っているのに、実像は知らない生き物たちを、毎日1本ずつ動画で解き明かす図鑑チャンネルの公式サイトです。",
+        "sub": "深海・古代・危険・UMA・伝説――名前は知っているのに、実像は知らない生き物たちを、記録と実測で解き明かす図鑑チャンネルの公式サイトです。全300話、収録完了。",
         "btn_sub": "▶ チャンネル登録",
         "btn_list": "本編プレイリスト",
         "lbl_live": "公開中", "lbl_soon": "公開予定", "lbl_all": "全クリーチャー",
         "unit": "体",
         "search_ph": "名前で検索（例：メガロドン、トラ、クラーケン）",
         "search_aria": "名前で検索",
-        "foot_yt": "YouTubeチャンネル", "foot_privacy": "プライバシーポリシー",
+        "foot_yt": "YouTubeチャンネル", "foot_privacy": "プライバシーポリシー", "foot_about": "このサイトについて",
         "itemlist_name": "公開中のクリーチャー一覧",
         "mode_zukan": "図鑑", "mode_map": "マップ",
         "vs_btn": "⚔ VS対決", "today_title": "今日の一体", "gacha_btn": "🎲 ランダムガチャ",
@@ -175,17 +175,17 @@ LANGS = {
     },
     "en": {
         "site_name": "World Creature Zukan",
-        "title": "World Creature Zukan | 300 Creatures That Really Exist — Deep-Sea, Ancient, Dangerous & Cryptid Videos, One Every Day",
-        "desc": "Official site of the World Creature Zukan YouTube channel. 300 creatures that really exist (or just might) — deep-sea, ancient, dangerous, cryptids, legends and originals — revealed one video a day. Browse all 300 entries and the release schedule.",
+        "title": "World Creature Zukan | 300 Creatures That Really Exist — All 300 Episodes: Deep-Sea, Ancient, Dangerous & Cryptids",
+        "desc": "Official site of the World Creature Zukan YouTube channel. All 300 episodes collected: creatures that really exist (or just might) — deep-sea, ancient, dangerous, cryptids, legends and originals — with an entry, specs and habitat map for each.",
         "catch": 'Creatures that really exist — <span class="n300">300</span> of them.',
-        "sub": "Deep sea, ancient, dangerous, cryptids and legends — creatures whose names you know but whose true forms you don't, revealed one video a day. The official site of the World Creature Zukan channel.",
+        "sub": "Deep sea, ancient, dangerous, cryptids and legends — creatures whose names you know but whose true forms you don't, examined through records and measurements. All 300 episodes, complete.",
         "btn_sub": "▶ Subscribe",
         "btn_list": "Episode Playlist",
         "lbl_live": "Published", "lbl_soon": "Coming Soon", "lbl_all": "All Creatures",
         "unit": "",
         "search_ph": "Search by name (e.g. Megalodon, Tiger, Kraken)",
         "search_aria": "Search by name",
-        "foot_yt": "YouTube Channel", "foot_privacy": "Privacy Policy",
+        "foot_yt": "YouTube Channel", "foot_privacy": "Privacy Policy", "foot_about": "About",
         "itemlist_name": "Published Creatures",
         "mode_zukan": "Zukan", "mode_map": "Map",
         "vs_btn": "⚔ VS Battle", "today_title": "Creature of the Day", "gacha_btn": "🎲 Random Draw",
@@ -204,17 +204,17 @@ LANGS = {
     },
     "ko": {
         "site_name": "세계 크리처 도감",
-        "title": "세계 크리처 도감 | 진짜로 존재하는 생물 300종! 심해·고대·위험·UMA를 매일 영상으로 소개",
-        "desc": "유튜브 채널 '세계 크리처 도감' 공식 사이트. 심해·고대·위험·UMA·전설·오리지널까지, 진짜로 존재하는 (어쩌면 존재할지도 모르는) 생물 300종을 매일 1편씩 영상으로 파헤칩니다. 전 300종의 도감 데이터와 공개 일정을 게재.",
+        "title": "세계 크리처 도감 | 진짜로 존재하는 생물 300종! 심해·고대·위험·UMA 전 300편 수록",
+        "desc": "유튜브 채널 '세계 크리처 도감' 공식 사이트. 심해·고대·위험·UMA·전설·오리지널까지, 진짜로 존재하는 (어쩌면 존재할지도 모르는) 생물 300종을 영상으로 파헤치는 도감입니다. 전 300편을 수록하고 각 편의 해설·스펙·서식지 지도를 게재합니다.",
         "catch": '진짜로 존재하는 생물, <span class="n300">300종</span>.',
-        "sub": "심해·고대·위험·UMA·전설―― 이름은 알지만 실체는 모르는 생물들을 매일 1편씩 영상으로 파헤치는 도감 채널의 공식 사이트입니다.",
+        "sub": "심해·고대·위험·UMA·전설―― 이름은 알지만 실체는 모르는 생물들을 기록과 실측으로 파헤치는 도감 채널의 공식 사이트입니다. 전 300편 수록 완료.",
         "btn_sub": "▶ 채널 구독",
         "btn_list": "본편 재생목록",
         "lbl_live": "공개 중", "lbl_soon": "공개 예정", "lbl_all": "전체 크리처",
         "unit": "종",
         "search_ph": "이름으로 검색 (예: 메갈로돈, 호랑이, 크라켄)",
         "search_aria": "이름으로 검색",
-        "foot_yt": "YouTube 채널", "foot_privacy": "개인정보 처리방침",
+        "foot_yt": "YouTube 채널", "foot_privacy": "개인정보 처리방침", "foot_about": "사이트 소개",
         "itemlist_name": "공개 중인 크리처 목록",
         "mode_zukan": "도감", "mode_map": "지도",
         "vs_btn": "⚔ VS 대결", "today_title": "오늘의 크리처", "gacha_btn": "🎲 랜덤 뽑기",
@@ -233,17 +233,17 @@ LANGS = {
     },
     "zh": {
         "site_name": "世界生物图鉴",
-        "title": "世界生物图鉴 | 真实存在的300种生物！深海·古代·危险·UMA每日视频介绍",
-        "desc": "YouTube频道「世界生物图鉴」官方网站。从深海、古代、危险、UMA、传说到原创，真实存在（也许存在）的300种生物，每天1支视频逐一揭秘。收录全部300种图鉴数据与发布时间表。",
+        "title": "世界生物图鉴 | 真实存在的300种生物！深海·古代·危险·UMA全300集收录",
+        "desc": "YouTube频道「世界生物图鉴」官方网站。从深海、古代、危险、UMA、传说到原创，真实存在（也许存在）的300种生物，用记录与实测逐一揭秘。已收录全部300集，并掲載每集解说、规格与栖息地地图。",
         "catch": '真实存在的生物，<span class="n300">300种</span>。',
-        "sub": "深海、古代、危险、UMA、传说——那些只闻其名、不见真容的生物，每天1支视频逐一揭秘。这里是图鉴频道的官方网站。",
+        "sub": "深海、古代、危险、UMA、传说——那些只闻其名、不见真容的生物，用记录与实测逐一揭秘。全300集收录完成。",
         "btn_sub": "▶ 订阅频道",
         "btn_list": "正片播放列表",
         "lbl_live": "已发布", "lbl_soon": "即将发布", "lbl_all": "全部生物",
         "unit": "种",
         "search_ph": "按名称搜索（例如：巨齿鲨、虎、克拉肯）",
         "search_aria": "按名称搜索",
-        "foot_yt": "YouTube频道", "foot_privacy": "隐私政策",
+        "foot_yt": "YouTube频道", "foot_privacy": "隐私政策", "foot_about": "关于本站",
         "itemlist_name": "已发布生物列表",
         "mode_zukan": "图鉴", "mode_map": "地图",
         "vs_btn": "⚔ VS对决", "today_title": "今日生物", "gacha_btn": "🎲 随机抽取",
@@ -679,6 +679,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   <div class="links">
     <a href="https://www.youtube.com/@world_creature_zukan" target="_blank" rel="noopener">%%FOOT_YT%%</a>
     <a href="https://www.youtube.com/playlist?list=PLOZLUPs_fgis" target="_blank" rel="noopener">%%BTN_LIST%%</a>
+    <a href="about.html">%%FOOT_ABOUT%%</a>
     <a href="privacy.html">%%FOOT_PRIVACY%%</a>
   </div>
   <div>© %%SITE_NAME%%</div>
@@ -697,7 +698,7 @@ const todayStr = now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(n
 const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 
 function eff(e){
-  if (e.youtube_url && (e.status === "published" || (e.date && e.date <= todayStr))) return "live";
+  if (e.status === "published" || (e.youtube_url && e.date && e.date <= todayStr)) return "live";
   if (e.status === "in_production") return "making";
   if (e.status === "scheduled") return "soon";
   return "planned";
@@ -745,9 +746,9 @@ function render(){
     else badge = '<span class="badge b-planned">' + esc(S.badge_planned) + '</span>';
     if (e.no === 298) badge += '<span class="badge b-early">' + esc(S.badge_early) + '</span>';
     const masked = (st !== "live"); /* 公開中以外は全てネタバレ防止マスク（デフォルトはマスク側） */
-    const media = st === "live"
+    const media = (st === "live" && e.youtube_url)
       ? '<img class="thumb" loading="lazy" src="https://i.ytimg.com/vi/' + ytId(e.youtube_url) + '/hqdefault.jpg" alt="' + esc(e.name) + '">'
-      : '<div class="thumb-ph' + (masked ? ' q' : '') + '">' + (masked ? '？？？' : String(e.no).padStart(3, "0")) + '</div>';
+      : '<div class="thumb-ph' + (masked ? ' q' : '') + '">' + (masked ? '？？？' : esc(e.name)) + '</div>';
     const dispName = masked ? '？？？' : esc(e.name);
     const dispHook = masked ? esc(S.teaser) : (e.hook ? esc(e.hook) : '');
     const inner = '<div class="media">' + media + '<div class="sticker">' + no + '</div></div>' +
@@ -811,7 +812,7 @@ function popupHtml(c){
   const st = eff(e);
   const no = "No." + String(e.no).padStart(3, "0");
   if (st === "live"){
-    let h = '<img class="pop-thumb" loading="lazy" src="https://i.ytimg.com/vi/' + ytId(e.youtube_url) + '/hqdefault.jpg" alt="' + esc(e.name) + '">';
+    let h = e.youtube_url ? '<img class="pop-thumb" loading="lazy" src="https://i.ytimg.com/vi/' + ytId(e.youtube_url) + '/hqdefault.jpg" alt="' + esc(e.name) + '">' : '<div class="pop-thumb-ph">' + esc(e.name) + '</div>';
     h += '<span class="pop-no">' + no + '</span>';
     h += '<div class="pop-name">' + esc(e.name) + '</div>';
     h += '<span class="pop-cat">' + esc(e.category) + '</span>';
@@ -819,7 +820,7 @@ function popupHtml(c){
     if (e.hook) h += '<p class="pop-hook">' + esc(e.hook) + '</p>';
     h += '<div class="pop-btns">';
     if (e.detail) h += '<a class="pop-btn detail" href="creature/' + String(e.no).padStart(3, "0") + DETAIL_SUFFIX + '.html">' + esc(S.map_detail) + '</a>';
-    h += '<a class="pop-btn watch" href="' + e.youtube_url + '" target="_blank" rel="noopener">' + esc(S.map_watch) + '</a>';
+    if (e.youtube_url) h += '<a class="pop-btn watch" href="' + e.youtube_url + '" target="_blank" rel="noopener">' + esc(S.map_watch) + '</a>';
     h += '</div>';
     return h;
   }
@@ -961,8 +962,8 @@ def episode_view(e, lang):
 
 
 def is_live(e, today):
-    return bool(e.get("youtube_url")) and (
-        e["status"] == "published" or (e.get("date") and e["date"] <= today))
+    return e["status"] == "published" or (
+        bool(e.get("youtube_url")) and e.get("date") and e["date"] <= today)
 
 
 def region_of(e, lang):
@@ -1103,6 +1104,7 @@ def build_page(episodes, lang, today):
         "%%SEARCH_ARIA%%": L["search_aria"],
         "%%FOOT_YT%%": L["foot_yt"],
         "%%FOOT_PRIVACY%%": L["foot_privacy"],
+        "%%FOOT_ABOUT%%": L["foot_about"],
         "%%DETAIL_SUFFIX%%": DETAIL_SUFFIX[lang],
         "%%MODE_ZUKAN%%": L["mode_zukan"],
         "%%MODE_MAP%%": L["mode_map"],
@@ -1217,6 +1219,8 @@ DETAIL_TEMPLATE = r"""<!DOCTYPE html>
   .daterow b{color:var(--text);}
   .hook{font-size:1.02rem; color:var(--text); margin-top:14px; line-height:1.8;}
   .hook.teaser{color:var(--muted);}
+  .desc-body{margin-top:16px; font-size:.98rem; line-height:1.95; color:#dfe5f7;}
+  .desc-body h2{font-family:var(--display); font-size:1.05rem; font-weight:900; color:var(--yellow); margin-bottom:8px;}
   /* ===== 図鑑スペック（公開中のみ表示） ===== */
   .spec{margin-top:20px; background:var(--panel2); border:3px solid #000;
     border-top:8px solid var(--cyan); border-radius:10px; box-shadow:5px 5px 0 rgba(0,0,0,.5);
@@ -1289,6 +1293,7 @@ DETAIL_TEMPLATE = r"""<!DOCTYPE html>
       <div class="badges">%%BADGES%%</div>
       %%DATEROW%%
       <p class="hook%%TEASER_CLS%%">%%HOOK%%</p>
+      %%DESC_BODY%%
       %%SPEC%%
       %%WATCH%%
       %%SHARE%%
@@ -1300,6 +1305,7 @@ DETAIL_TEMPLATE = r"""<!DOCTYPE html>
   <div class="links">
     <a href="%%TOP_HREF%%">%%SITE_NAME%%</a>
     <a href="https://www.youtube.com/@world_creature_zukan" target="_blank" rel="noopener">%%FOOT_YT%%</a>
+    <a href="../about.html">%%FOOT_ABOUT%%</a>
     <a href="%%PRIVACY_HREF%%">%%FOOT_PRIVACY%%</a>
   </div>
   <div>© %%SITE_NAME%%</div>
@@ -1390,11 +1396,11 @@ def build_spec_html(e, lang):
 def build_detail_jsonld(e, lang, live):
     L = LANGS[lang]
     url = detail_url(e["no"], lang)
-    if live:
+    if live and e.get("youtube_url"):
         video = {
             "@type": "VideoObject",
             "name": name_of(e, lang),
-            "description": hook_of(e, lang) or L["desc"],
+            "description": (e.get("description_ja") if lang == "ja" else None) or hook_of(e, lang) or L["desc"],
             "thumbnailUrl": f"https://i.ytimg.com/vi/{e['youtube_url'].split('/')[-1]}/hqdefault.jpg",
             "url": e["youtube_url"],
         }
@@ -1408,6 +1414,16 @@ def build_detail_jsonld(e, lang, live):
             "inLanguage": lang,
             "isPartOf": {"@type": "WebSite", "name": L["site_name"], "url": page_url(lang)},
             "mainEntity": video,
+        }
+    elif live:
+        data = {
+            "@context": "https://schema.org",
+            "@type": "ItemPage",
+            "name": f"{name_of(e, lang)} | {L['site_name']}",
+            "url": url,
+            "inLanguage": lang,
+            "isPartOf": {"@type": "WebSite", "name": L["site_name"], "url": page_url(lang)},
+            "description": (e.get("description_ja") if lang == "ja" else None) or hook_of(e, lang) or L["desc"],
         }
     else:
         # 未公開分は本名・フックを構造化データにも一切出さない
@@ -1433,13 +1449,19 @@ def build_detail_page(e, lang, today, prev_e, next_e):
     if live:
         disp_name = name_of(e, lang)
         title = f"{disp_name} | No.{no3} | {L['site_name']}"
-        desc = hook_of(e, lang) or L["desc"]
-        og_image = f"https://i.ytimg.com/vi/{e['youtube_url'].split('/')[-1]}/hqdefault.jpg"
-        media = (f'<img class="thumb" src="{og_image}" alt="{esc(disp_name)}">')
+        desc_body = e.get("description_ja") if lang == "ja" else ""
+        desc = (desc_body[:120] if desc_body else hook_of(e, lang)) or L["desc"]
+        if e.get("youtube_url"):
+            og_image = f"https://i.ytimg.com/vi/{e['youtube_url'].split('/')[-1]}/hqdefault.jpg"
+            media = (f'<img class="thumb" src="{og_image}" alt="{esc(disp_name)}">')
+            watch = (f'<a class="btn" href="{e["youtube_url"]}" target="_blank" '
+                     f'rel="noopener">{esc(D["watch"])}</a>')
+        else:
+            og_image = OG_IMAGE
+            media = f'<div class="thumb-ph">{esc(disp_name)}</div>'
+            watch = ""
         hook_html = esc(hook_of(e, lang))
         teaser_cls = ""
-        watch = (f'<a class="btn" href="{e["youtube_url"]}" target="_blank" '
-                 f'rel="noopener">{esc(D["watch"])}</a>')
         badges = f'<span class="badge b-live">{esc(J["badge_live"])}</span>'
     else:
         disp_name = "？？？"
@@ -1448,6 +1470,7 @@ def build_detail_page(e, lang, today, prev_e, next_e):
         og_image = OG_IMAGE
         media = '<div class="thumb-ph">？？？</div>'
         hook_html = esc(J["teaser"])
+        desc_body = ""
         teaser_cls = " teaser"
         watch = ""
         if e["status"] == "in_production":
@@ -1518,12 +1541,14 @@ def build_detail_page(e, lang, today, prev_e, next_e):
         "%%DATEROW%%": daterow,
         "%%TEASER_CLS%%": teaser_cls,
         "%%HOOK%%": hook_html,
+        "%%DESC_BODY%%": (f'<section class="desc-body"><h2>解説</h2><p>{esc(desc_body)}</p></section>' if desc_body else ""),
         "%%SPEC%%": spec_html,
         "%%WATCH%%": watch,
         "%%SHARE%%": share_html,
         "%%NAV%%": nav,
         "%%FOOT_YT%%": esc(L["foot_yt"]),
         "%%FOOT_PRIVACY%%": esc(L["foot_privacy"]),
+        "%%FOOT_ABOUT%%": esc(L["foot_about"]),
     }
     for k, v in repl.items():
         html = html.replace(k, v)
@@ -1729,6 +1754,7 @@ VS_TEMPLATE = r"""<!DOCTYPE html>
   <div class="links">
     <a href="%%TOP_HREF%%">%%SITE_NAME%%</a>
     <a href="https://www.youtube.com/@world_creature_zukan" target="_blank" rel="noopener">%%FOOT_YT%%</a>
+    <a href="about.html">%%FOOT_ABOUT%%</a>
     <a href="privacy.html">%%FOOT_PRIVACY%%</a>
   </div>
   <div>© %%SITE_NAME%%</div>
@@ -1883,6 +1909,7 @@ def build_vs_page(episodes, lang, today):
         "%%BACK%%": esc(DETAIL_STRINGS[lang]["back"]),
         "%%FOOT_YT%%": esc(L["foot_yt"]),
         "%%FOOT_PRIVACY%%": esc(L["foot_privacy"]),
+        "%%FOOT_ABOUT%%": esc(L["foot_about"]),
         "%%DETAIL_SUFFIX%%": DETAIL_SUFFIX[lang],
         "%%VS_DATA%%": json.dumps(vs_data(episodes, lang, today), ensure_ascii=False),
         "%%V_STRINGS%%": json.dumps(V, ensure_ascii=False),
@@ -1890,6 +1917,80 @@ def build_vs_page(episodes, lang, today):
     for k, v in repl.items():
         html = html.replace(k, v)
     return html
+
+
+def build_about_page():
+    """About／運営者ページ（AdSense再審査対応・2026-12-30追加）。"""
+    return f"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{GA_SNIPPET}
+{ADSENSE_SNIPPET}
+{favicon_links("")}
+<title>このサイトについて | 世界クリーチャー図鑑</title>
+<meta name="description" content="世界クリーチャー図鑑 公式サイトについて。YouTubeチャンネルの紹介、全300話の収録内容、図鑑の判定方針、運営者情報とお問い合わせ先を掲載しています。">
+<link rel="canonical" href="{SITE}/about.html">
+<meta property="og:title" content="このサイトについて | 世界クリーチャー図鑑">
+<meta property="og:description" content="深海・古代・危険・UMA・伝説まで、本当にいる（かもしれない）生き物300体を記録と実測で解き明かす図鑑チャンネルの公式サイトです。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{SITE}/about.html">
+<meta property="og:image" content="{OG_IMAGE}">
+<style>
+  *{{box-sizing:border-box; margin:0; padding:0;}}
+  body{{background:radial-gradient(rgba(130,160,255,.07) 1.2px, transparent 1.4px),
+      linear-gradient(180deg,#04060f 0%,#081026 55%,#04060f 100%);
+    background-size:22px 22px, 100% 100%; color:#f2f0e6; line-height:1.9;
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;}}
+  main{{max-width:820px; margin:0 auto; padding:48px 20px 70px;}}
+  h1{{font-size:1.7rem; font-weight:900; margin-bottom:.4em;
+    background:linear-gradient(92deg,#ffd23f,#ff9a1f,#ff4136);
+    -webkit-background-clip:text; background-clip:text; color:transparent;}}
+  h2{{font-size:1.08rem; font-weight:800; margin:1.8em 0 .5em; color:#ffd23f;}}
+  p, li{{font-size:.94rem; color:#c9d2ee;}}
+  ul{{padding-left:1.4em;}}
+  a{{color:#2fc4ff;}}
+  .back{{margin-top:3em; font-size:.9rem;}}
+</style>
+</head>
+<body>
+<main>
+  <h1>このサイトについて</h1>
+  <p>「世界クリーチャー図鑑」は、深海・古代・危険・UMA・伝説・オリジナルまで、本当にいる（かもしれない）生き物300体を、記録と実測で解き明かすYouTubeチャンネルです。当サイトはその公式サイトで、全300話の図鑑データ（各話の解説、体長・体重・危険度などのスペック、生息地マップ、VS比較）を収録しています。</p>
+
+  <h2>図鑑の方針</h2>
+  <ul>
+    <li>実在する生き物を本体とし、深海・古代・危険な生き物を中心に扱います。</li>
+    <li>伝説・UMAの題材は、実在との接点があるものに限り、「伝説」「UMA」と分類を明示して扱います。</li>
+    <li>有名な数字や言い伝えは、そのまま断定せず、出典と実測を分けて判定します。諸説ある数値については、各動画の概要欄に参考資料を記載しています。</li>
+    <li>最終回のNo.300は特例として、人間（ホモ・サピエンス）自身を図鑑の物差しで測っています。</li>
+  </ul>
+
+  <h2>コンテンツ</h2>
+  <ul>
+    <li><a href="index.html">図鑑トップ（全300体の一覧・検索・マップ）</a></li>
+    <li><a href="vs.html">VS比較モード</a></li>
+    <li><a href="{CHANNEL_URL}" target="_blank" rel="noopener">YouTubeチャンネル「世界クリーチャー図鑑」</a></li>
+    <li><a href="{PLAYLIST_URL}" target="_blank" rel="noopener">本編プレイリスト（全300話）</a></li>
+  </ul>
+  <p>各クリーチャーの個別ページには、その話の解説文と動画へのリンクを掲載しています。英語・韓国語・中国語版のページも用意しています。</p>
+
+  <h2>運営者情報</h2>
+  <p>運営者：世界クリーチャー図鑑<br>
+  当サイトおよびYouTubeチャンネル「世界クリーチャー図鑑」の運営者が、企画・制作・編集を行っています。個人名・住所等の個人情報は公開していません。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>ご意見・ご感想、掲載内容に関するご指摘は、<a href="{CHANNEL_URL}" target="_blank" rel="noopener">YouTubeチャンネル</a>の各動画のコメント欄からお寄せください。内容を確認のうえ、必要に応じて訂正・追記を行います。</p>
+
+  <h2>著作権・引用について</h2>
+  <p>当サイトおよび動画で使用する写真・映像は、主にWikimedia Commons等のライセンス明示素材と、チャンネル制作のオリジナル素材です。各素材の出典・ライセンスは、各動画の概要欄に記載しています。当サイトの文章・図鑑データの無断転載はご遠慮ください。</p>
+
+  <p class="back"><a href="index.html">← トップページに戻る</a>　<a href="privacy.html">プライバシーポリシー</a></p>
+</main>
+</body>
+</html>
+"""
 
 
 def build_sitemap(episodes, today):
@@ -1917,8 +2018,14 @@ def build_sitemap(episodes, today):
             lines.append(f"    <loc>{detail_url(e['no'], lang)}</loc>")
             lines.append(f"    <lastmod>{today}</lastmod>")
             lines.append("  </url>")
-    lines.append("  <url>")
-    lines.append(f"    <loc>{SITE}/privacy.html</loc>")
+    for extra in ("about.html", "privacy.html"):
+        lines.append("  <url>")
+        lines.append(f"    <loc>{SITE}/{extra}</loc>")
+        lines.append(f"    <lastmod>{today}</lastmod>")
+        lines.append("  </url>")
+    if False:
+        lines.append("  <url>")
+        lines.append(f"    <loc>{SITE}/privacy.html</loc>")
     lines.append(f"    <lastmod>{today}</lastmod>")
     lines.append("  </url>")
     lines.append("</urlset>")
@@ -1947,7 +2054,8 @@ def main():
             f.write(html)
         print(f"generated {out} ({len(html)} bytes, lang={lang}, vs)")
     for name, content in [("sitemap.xml", build_sitemap(episodes, today)),
-                          ("robots.txt", build_robots())]:
+                          ("robots.txt", build_robots()),
+                          ("about.html", build_about_page())]:
         out = os.path.join(HERE, name)
         with open(out, "w", encoding="utf-8") as f:
             f.write(content)
