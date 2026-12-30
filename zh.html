@@ -2174,11 +2174,6 @@
     <a class="btn btn-sub" href="https://www.youtube.com/@world_creature_zukan?sub_confirmation=1" target="_blank" rel="noopener">▶ 订阅频道</a>
     <a class="btn btn-list" href="https://www.youtube.com/playlist?list=PLOZLUPs_fgis" target="_blank" rel="noopener">正片播放列表</a>
   </div>
-  <div class="stats">
-    <div class="stat live"><div class="num" id="stLive">-</div><div class="lbl">已发布</div></div>
-    <div class="stat soon"><div class="num" id="stSoon">-</div><div class="lbl">即将发布</div></div>
-    <div class="stat all"><div class="num" id="stAll">300</div><div class="lbl">全部生物</div></div>
-  </div>
 </header>
 <main>
   <div class="controls" id="controls">
@@ -2280,16 +2275,8 @@ function render(){
   }).join("");
 }
 
-function renderStats(){
-  let live = 0, soon = 0;
-  EPISODES.forEach(e => { const s = eff(e); if (s === "live") live++; else if (s === "soon" || s === "making") soon++; });
-  document.getElementById("stLive").textContent = live + S.unit;
-  document.getElementById("stSoon").textContent = soon + S.unit;
-  document.getElementById("stAll").textContent = EPISODES.length + S.unit;
-}
-
 document.getElementById("q").addEventListener("input", ev => { curQuery = ev.target.value.trim(); render(); });
-renderChips(); renderStats(); render();
+renderChips(); render();
 
 /* ===== ランダムガチャ（最上部バーのボタン） =====
    公開中からランダムで1体を選び、その個別ページへ直接遷移する。
